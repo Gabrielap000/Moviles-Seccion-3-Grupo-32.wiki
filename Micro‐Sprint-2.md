@@ -25,3 +25,24 @@ Links to individual audio interviews
 * Problem 3 Interview 1
 * Problem 3 Interview 2
 
+## Situations for each interview
+### Situation 1
+"What", "How", "Why" methodology
+
+### Situation 2
+"What", "How", "Why" methodology
+
+### Situation 3
+"What", "How", "Why" methodology
+
+### Situation 4
+"What", "How", "Why" methodology
+
+## Journey Maps
+2 Pictures
+
+## Brainstorming Process
+Explanation
+
+## Video Prototype
+Link
