@@ -5,6 +5,7 @@ En los siguientes links podras encontrar las entregas:
 
 
 Este grupo esta compuesto por 6 integrantes:
+
 Sub Grupo 1:
 * Juan Felipe Patiño
 * Gabriela Paez
