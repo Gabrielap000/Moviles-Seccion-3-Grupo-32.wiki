@@ -10,7 +10,9 @@
 
 ## Interview Structure
 Introduction (applies to all 4 problems): 
+
 a. Can you please introduce yourself and share your background? 
+
 b. Are you currently residing in Bogota, or have you visited the city before?
 
 ### Interview Structure for Problem 1
@@ -28,6 +30,13 @@ The interview will have the following questions:
 ### Interview Structure for Problem 2
 
 gwen, gaby
+
+Safety Concerns:
+a. Are you familiar with navigation apps? 
+             If you are, which ones are you familiar with? 
+
+b. Safety concerns in urban environments like Bogota?
+
 
 
 
