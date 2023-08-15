@@ -1,4 +1,4 @@
-## Selected Problems:
+# Selected Problems:
 
 1) University Gastronomic Offer
 
@@ -8,14 +8,14 @@
 
 4) Finding places within a defined range that sells certain products at good prices and safe locations
 
-## Interview Structure
+# Interview Structure
 Introduction (applies to all 4 problems): 
 
 a. Can you please introduce yourself and share your background? 
 
 b. Are you currently residing in Bogota, or have you visited the city before?
 
-### Interview Structure for Problem 1
+## Interview Structure for Problem 1
 
 The interview will have the following questions:
 
@@ -27,7 +27,7 @@ The interview will have the following questions:
 
 4- Are you interested on expanding your horizons with food without leaving the area around the University?
 
-### Interview Structure for Problem 2
+## Interview Structure for Problem 2
 
 gwen, gaby
 
@@ -57,16 +57,16 @@ h. Are you aware of any existing safety-focused navigation apps in Bogota?
              g.1 Have you used any of them? 
              g.2 What are their names? 
 
-### Interview Structure for Problem 3
+## Interview Structure for Problem 3
 
 juan martin
 
 
-### Interview Structure for Problem 4
+## Interview Structure for Problem 4
 
 juan felipe
 
-## Interview Summary
+# Interview Summary
 
 Link to the audio summary
 Links to individual audio interviews
@@ -75,24 +75,24 @@ Links to individual audio interviews
 * Interview 3
 * Interview 4
 
-## Situations for each interview
-### Situation 1
+# Situations for each interview
+## Situation 1
 "What", "How", "Why" methodology
 
-### Situation 2
+## Situation 2
 "What", "How", "Why" methodology
 
-### Situation 3
+## Situation 3
 "What", "How", "Why" methodology
 
-### Situation 4
+## Situation 4
 "What", "How", "Why" methodology
 
-## Journey Maps
+# Journey Maps
 2 Pictures
 
-## Brainstorming Process
+# Brainstorming Process
 Explanation
 
-## Video Prototype
+# Video Prototype
 Link
