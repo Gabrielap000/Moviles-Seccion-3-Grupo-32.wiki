@@ -11,8 +11,15 @@
 ## Interview Structure
 ### Interview Structure for Problem 1
 
-gustavo, cesar
+The interview will have the following questions:
 
+1- Do you have any food preference or you have any restriction regarding food?
+
+2- Have you ever found food that fits more to the food you had at home or it's more of you liking?
+
+3- How could you describe your process of adapting to eat in this sector or nearby the Uni?
+
+4- Are you interested on expanding your horizons with food without leaving the area around the University?
 
 ### Interview Structure for Problem 2
 
