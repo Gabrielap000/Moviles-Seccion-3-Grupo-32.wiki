@@ -19,13 +19,23 @@ b. Are you currently residing in Bogota, or have you visited the city before?
 
 The interview will have the following questions:
 
-1- Do you have any food preference or you have any restriction regarding food?
+1- Do you have any food preference, or you have any restriction regarding food?
 
-2- Have you ever found food that fits more to the food you had at home or it's more of you liking?
+2- Have you ever found food that fits more to the food you had at home or it's more of your liking?
 
-3- How could you describe your process of adapting to eat in this sector or nearby the Uni?
+3- How could you describe your process of adapting to eat in this sector or nearby the University?
 
 4- Are you interested on expanding your horizons with food without leaving the area around the University?
+
+5- What percentage of the food offer do you know around the University?
+
+6- What process do you follow if you want to try a new gastronomic option?
+
+7- How crowded is your favorite restaurant? And what implications does it have?
+
+8- Do follow any kind of food content creator? And do you follow the recommendations made by these creators?
+
+
 
 ## Interview Structure for Problem 2: Identifying Safe Zones in Bogotá and their Paths
 
