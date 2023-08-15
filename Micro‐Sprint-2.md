@@ -6,7 +6,7 @@
 
 3) Campus Interactive Map Application 
 
-4) App that tells you where you can buy things in a polygon location that you enclose. 
+4) Finding places within a defined range that sells certain products at good prices and safe locations
 
 ## Interview Structure
 ### Interview Structure for Problem 1
