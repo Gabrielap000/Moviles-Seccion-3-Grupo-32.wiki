@@ -1,8 +1,12 @@
-## Selected Problems
-1. First
-2. Second
-3. Third
-4. Fourth
+## Selected Problems:
+
+1) University Gastronomic Offer
+
+2) Map which tells people dangerous places in Bogota (Fast but safest way to get to a place).
+
+3) Campus Interactive Map Application 
+
+4) App that tells you where you can buy things in a polygon location that you enclose. 
 
 ## Interview Structure
 ### Interview Structure for Problem 1
