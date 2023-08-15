@@ -35,18 +35,21 @@ Safety Concerns:
 a. Are you familiar with navigation apps? 
              a.1 If you are, which ones are you familiar with? 
 
-b. Do you have safety concerns in Bogota?
-             b.1 What are they? 
+b. Do you have safety concerns in Bogota from what you have heard?
+             b.1 If you have, what are they? 
 
 c. Have you ever felt unsafe while navigating through Bogota? 
-             c.1 If you have felt unsafe 
-       Could you share any experiences? 
+             If you have felt unsafe, please answer the following questions: 
+             c.1 Could you share any experiences? 
+             c.2 How were you navigating when you felt unsafe (in a car, in transmilenio, walking, in taxi, etc)?
+             c.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)?
+         
+d. In your opinion, how important is it to have access to information about dangerous areas in Bogota? 
 
-d. In your opinion, how important is it to have access to information about dangerous areas in a city when using a navigation app? c. Are you aware of any existing safety-focused navigation apps in Bogota? If yes, have you used any of them? 
-
-
-
-
+e. Are you aware of any existing safety-focused navigation apps in Bogota? 
+             If you have, 
+             e.1 Have you used any of them? 
+             e.2 What are their names? 
 
 ### Interview Structure for Problem 3
 
