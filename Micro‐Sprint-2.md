@@ -2,11 +2,11 @@
 
 1) University Gastronomic Offer
 
-2) Map which tells people dangerous places in Bogota (Fast but safest way to get to a place).
+2) Identifying Safe Zones in Bogotá and Paths with them
 
 3) Campus Interactive Map Application 
 
-4) Finding places within a defined range that sells certain products at good prices and safe locations
+4) Finding Store for products in Safe Places with Good Prices
 
 # Interview Structure
 Introduction (applies to all 4 problems): 
