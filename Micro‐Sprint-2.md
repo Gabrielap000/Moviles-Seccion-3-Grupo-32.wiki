@@ -33,9 +33,16 @@ gwen, gaby
 
 Safety Concerns:
 a. Are you familiar with navigation apps? 
-             If you are, which ones are you familiar with? 
+             a.1 If you are, which ones are you familiar with? 
 
-b. Safety concerns in urban environments like Bogota?
+b. Do you have safety concerns in Bogota?
+             b.1 What are they? 
+
+c. Have you ever felt unsafe while navigating through Bogota? 
+             c.1 If you have felt unsafe 
+       Could you share any experiences? 
+
+d. In your opinion, how important is it to have access to information about dangerous areas in a city when using a navigation app? c. Are you aware of any existing safety-focused navigation apps in Bogota? If yes, have you used any of them? 
 
 
 
