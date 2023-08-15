@@ -32,15 +32,15 @@ The interview will have the following questions:
 gwen, gaby
 
 Safety Concerns:
-a. Are you familiar with navigation apps? 
-             a.1 If you are, which ones are you familiar with? 
+* a. Are you familiar with navigation apps? 
+             > a.1 If you are, which ones are you familiar with? 
 
-b. What mode of transportation do you usually use to travel in Bogota?
+* b. What mode of transportation do you usually use to travel in Bogota?
 
-c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? 
+* c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? 
 
-d. Do you have safety concerns in Bogota from what you have heard?
-             c.1 If you have, what are they? 
+* d. Do you have safety concerns in Bogota from what you have heard?
+             ``c.1 If you have, what are they? 
 
 e. Have you ever felt unsafe while navigating through Bogota? 
              If you have felt unsafe, please answer the following questions: 
@@ -70,7 +70,7 @@ juan felipe
 
 Link to the audio summary
 Links to individual audio interviews
-* [Interview 1](https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
+* (https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
 * Interview 1
 * Interview 1
 * Interview 1
