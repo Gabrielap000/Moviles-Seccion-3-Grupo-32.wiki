@@ -119,6 +119,10 @@ Link to the audio summary
 ## Interview 6
 [Link to Interview 6]()
 
+## Interview 7
+[Link to Interview 7]()
+
+
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
 
