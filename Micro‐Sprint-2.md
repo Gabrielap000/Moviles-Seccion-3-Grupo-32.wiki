@@ -71,9 +71,9 @@ juan felipe
 Link to the audio summary
 Links to individual audio interviews
 * (https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
-* Interview 1
-* Interview 1
-* Interview 1
+* Interview 2
+* Interview 3
+* Interview 4
 
 ## Situations for each interview
 ### Situation 1
