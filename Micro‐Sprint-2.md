@@ -90,6 +90,24 @@ Link to the audio summary
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
 
+## Interview 4
+[Link to Interview 4]()
+
+### Complete Situations
+4 times the "What", "How", "Why" methodology pero interview
+
+## Interview 5
+[Link to Interview 5]()
+
+### Complete Situations
+4 times the "What", "How", "Why" methodology pero interview
+
+## Interview 6
+[Link to Interview 6]()
+
+### Complete Situations
+4 times the "What", "How", "Why" methodology pero interview
+
 # Journey Maps
 
 2 Pictures
