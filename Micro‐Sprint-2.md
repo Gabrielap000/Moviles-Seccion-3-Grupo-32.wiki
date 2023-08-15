@@ -33,16 +33,14 @@ gwen, gaby
 
 Safety Concerns:
 * a. Are you familiar with navigation apps? 
-
-             > a.1 If you are, which ones are you familiar with? 
+> a.1 If you are, which ones are you familiar with? 
 
 * b. What mode of transportation do you usually use to travel in Bogota?
 
 * c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? 
 
 * d. Do you have safety concerns in Bogota from what you have heard?
-
-            > c.1 If you have, what are they? 
+> d.1 If you have, what are they? 
 
 * e. Have you ever felt unsafe while navigating through Bogota? 
 
