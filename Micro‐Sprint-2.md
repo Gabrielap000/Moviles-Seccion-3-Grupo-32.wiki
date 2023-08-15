@@ -9,6 +9,10 @@
 4) Finding places within a defined range that sells certain products at good prices and safe locations
 
 ## Interview Structure
+Introduction (applies to all 4 problems): 
+a. Can you please introduce yourself and share your background? 
+b. Are you currently residing in Bogota, or have you visited the city before?
+
 ### Interview Structure for Problem 1
 
 The interview will have the following questions:
@@ -24,6 +28,8 @@ The interview will have the following questions:
 ### Interview Structure for Problem 2
 
 gwen, gaby
+
+
 
 
 ### Interview Structure for Problem 3
