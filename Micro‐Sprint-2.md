@@ -29,7 +29,6 @@ The interview will have the following questions:
 
 ## Interview Structure for Problem 2: Identifying Safe Zones in Bogotá and their Paths
 
-gwen, gaby
 
 Safety Concerns:
 a. Are you familiar with navigation apps? 
@@ -45,8 +44,11 @@ d. Do you have safety concerns in Bogota from what you have heard?
 e. Have you ever felt unsafe while navigating through Bogota? 
 
 > If you have felt unsafe, please answer the following questions: 
+
 > > d.1 Could you share any experiences? 
+
 > > d.2 How were you navigating when you felt unsafe (in a car, in transmilenio, walking, in taxi, etc)?
+
 > > d.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)?
 
 f. Do you usually take your phone out when you are on the street?
@@ -55,7 +57,9 @@ g. In your opinion, how important is it to have access to information about dang
 
 h. Are you aware of any existing safety-focused navigation apps in Bogota? 
 > If you have, 
+
 > > h.1 Have you used any of them? 
+
 > > h.2 What are their names? 
 
 ## Interview Structure for Problem 3: Campus Interactive Map Application 
@@ -79,7 +83,7 @@ Link to the audio summary
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 2
-[Link to Interview 2]()
+[Link to Interview 2](https://drive.google.com/file/d/1JQIeMaLEGrGrNg87J8crrbIbuJi0o-K-/view?usp=sharing)
 
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
