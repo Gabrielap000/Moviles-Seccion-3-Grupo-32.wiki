@@ -37,7 +37,7 @@ a. Are you familiar with navigation apps?
 
 b. What mode of transportation do you usually use to travel in Bogota?
 
-c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary ? 
+c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? 
 
 d. Do you have safety concerns in Bogota from what you have heard?
              c.1 If you have, what are they? 
@@ -70,7 +70,7 @@ juan felipe
 
 Link to the audio summary
 Links to individual audio interviews
-* Interview 1
+* [Interview 1](https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
 * Interview 1
 * Interview 1
 * Interview 1
