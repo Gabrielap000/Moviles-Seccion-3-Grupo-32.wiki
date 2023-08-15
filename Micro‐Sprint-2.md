@@ -33,16 +33,16 @@ gwen, gaby
 
 Safety Concerns:
 a. Are you familiar with navigation apps? 
-             a.1 If you are, which ones are you familiar with? 
+             * a.1 If you are, which ones are you familiar with? 
 
 b. Do you have safety concerns in Bogota from what you have heard?
-             b.1 If you have, what are they? 
+            *  b.1 If you have, what are they? 
 
 c. Have you ever felt unsafe while navigating through Bogota? 
              If you have felt unsafe, please answer the following questions: 
-             c.1 Could you share any experiences? 
-             c.2 How were you navigating when you felt unsafe (in a car, in transmilenio, walking, in taxi, etc)?
-             c.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)?
+            * c.1 Could you share any experiences? 
+            *  c.2 How were you navigating when you felt unsafe (in a car, in transmilenio, walking, in taxi, etc)?
+            *  c.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)?
          
 d. In your opinion, how important is it to have access to information about dangerous areas in Bogota? 
 
