@@ -70,30 +70,22 @@ juan felipe
 # Interview Summary
 
 Link to the audio summary
-Links to individual audio interviews
-* [Interview 1](https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
-* Interview 2
-* Interview 3
-* Interview 4
 
-# Situations for each interview
-## Situation 1
-"What", "How", "Why" methodology
+# Interviews
+## Interview 1
+[Link to Interview 1](https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
 
-## Situation 2
-"What", "How", "Why" methodology
-
-## Situation 3
-"What", "How", "Why" methodology
-
-## Situation 4
-"What", "How", "Why" methodology
+### Complete Situations
+4 times the "What", "How", "Why" methodology pero interview
 
 # Journey Maps
+
 2 Pictures
 
 # Brainstorming Process
+
 Explanation
 
 # Video Prototype
+
 Link
