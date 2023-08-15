@@ -27,12 +27,10 @@
 
 Link to the audio summary
 Links to individual audio interviews
-* Problem 1 Interview 1
-* Problem 1 Interview 2
-* Problem 2 Interview 1
-* Problem 2 Interview 2
-* Problem 3 Interview 1
-* Problem 3 Interview 2
+* Interview 1
+* Interview 1
+* Interview 1
+* Interview 1
 
 ## Situations for each interview
 ### Situation 1
