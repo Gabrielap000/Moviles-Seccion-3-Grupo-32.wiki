@@ -2,11 +2,11 @@
 
 1) University Gastronomic Offer
 
-2) Identifying Safe Zones in Bogotá and Paths with them
+2) Identifying Safe Zones in Bogotá and their Paths
 
 3) Campus Interactive Map Application 
 
-4) Finding Store for products in Safe Places with Good Prices
+4) Locating Store in Safe Places with Good Prices for Specific Products
 
 # Interview Structure
 Introduction (applies to all 4 problems): 
@@ -15,7 +15,7 @@ a. Can you please introduce yourself and share your background?
 
 b. Are you currently residing in Bogota, or have you visited the city before?
 
-## Interview Structure for Problem 1
+## Interview Structure for Problem 1: University Gastronomic Offer
 
 The interview will have the following questions:
 
@@ -27,7 +27,7 @@ The interview will have the following questions:
 
 4- Are you interested on expanding your horizons with food without leaving the area around the University?
 
-## Interview Structure for Problem 2
+## Interview Structure for Problem 2: Identifying Safe Zones in Bogotá and their Paths
 
 gwen, gaby
 
@@ -58,12 +58,12 @@ h. Are you aware of any existing safety-focused navigation apps in Bogota?
 > > h.1 Have you used any of them? 
 > > h.2 What are their names? 
 
-## Interview Structure for Problem 3
+## Interview Structure for Problem 3: Campus Interactive Map Application 
 
 juan martin
 
 
-## Interview Structure for Problem 4
+## Interview Structure for Problem 4: Locating Store in Safe Places with Good Prices for Specific Products
 
 juan felipe
 
@@ -74,6 +74,18 @@ Link to the audio summary
 # Interviews
 ## Interview 1
 [Link to Interview 1](https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
+
+### Complete Situations
+4 times the "What", "How", "Why" methodology pero interview
+
+## Interview 2
+[Link to Interview 2]()
+
+### Complete Situations
+4 times the "What", "How", "Why" methodology pero interview
+
+## Interview 3
+[Link to Interview 3]()
 
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
