@@ -11,17 +11,22 @@
 ## Interview Structure
 ### Interview Structure for Problem 1
 
+gustavo, cesar
 
 
 ### Interview Structure for Problem 2
 
+gwen, gaby
 
 
 ### Interview Structure for Problem 3
 
+juan martin
 
 
 ### Interview Structure for Problem 4
+
+juan felipe
 
 ## Interview Summary
 
