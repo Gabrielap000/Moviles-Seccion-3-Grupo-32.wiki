@@ -80,26 +80,35 @@ juan martin
 ## Interview Structure for Problem 4: Locating Store in Safe Places with Good Prices for Specific Products
 
 a. Can you briefly describe your typical shopping habits? Do you usually order online or do you prefer in store?
+
 > a.1. If online: Why do you like online shopping? What do you dislike about it?
+
 > a.2. If in store: What do you like about in store shopping? What do you dislike?
 
 b. Is there anything you frequently shop for?
 
 c. When shopping at stores what are the most important qualities for you?
 > c.1. If mention location: Do you like walking to and from? Or using a car or taxi or uber? How big of a factor is this?
+
 > > c.1.1. Is your choice usually for connivence and because you don't know another store?
+
 > c.2. If mentioned price: How important is price comparision between stores or brands of same product? How important is the low price for your store selection?
 
 d. How important is the safety of the area around the store? How big of an area of safety do you care about?
 
 e. If you like a place specifically would you recommend it to a friend, family, or online groups?
+
 > If yes: Which are the key factores for a store to get recommend?
 
 f. When you need something and you don't know where to buy it how do you usually get to a store or marketplace to buy it from?
 > f.1. If said asked friends/family/groups for help: Are these people usually more knowledgeable than you? Who do you trust more
+
 > f.2. If said look for place online: Where do you look online? How accurate is it usually?
+
 > > f.2.1. Have you had issues with places recommended online?
+
 > f.3. If said order online: Where do you order from and how long does it usually take? Have you had cases where you can't wait?
+
 > > f.3.1. If yes: What have you done in those cases?
 
 g. Thank you so much for your time, is there anything else you'd like to mention that wasn't addressed in any of the questions?
