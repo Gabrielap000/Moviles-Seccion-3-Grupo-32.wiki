@@ -120,7 +120,9 @@ Link to the audio summary
 # Interviews
 ## Interview 1
 [Link to Interview 1](https://drive.google.com/file/d/1HGHRmtATyhRG5WZ_CD-r5gpqCef8wjLr/view?usp=sharing)
+
 Interviewee: Daniella
+
 Interviewer: Gabriela
 
 ### Complete Situations
@@ -128,7 +130,9 @@ Interviewer: Gabriela
 
 ## Interview 2
 [Link to Interview 2](https://drive.google.com/file/d/1JQIeMaLEGrGrNg87J8crrbIbuJi0o-K-/view?usp=sharing)
+
 Interviewee: Lucas
+
 Interviewer: Gabriela
 
 ### Complete Situations
