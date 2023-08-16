@@ -39,9 +39,10 @@ f- What process do you follow if you want to try a new gastronomic option?
 
 g- How crowded is your favorite restaurant? And what implications does it have?
 - Ton restaurant préféré est-il souvent bondé ? Quelles en sont les implications pour toi?
- > g.1 If it's normally crowded answer the following questions:
- > > g.1.1 Have you ever left the restaurant based on how crowded it was?
- > > g.1.2 How much time do you spend waiting for your food?
+ > If it's normally crowded answer the following questions:
+ > > g.1 Have you ever left the restaurant based on how crowded it was?
+
+ > > g.2 How much time do you spend waiting for your food?
 
 h- Do you follow any kind of food content creator? And do you follow the recommendations made by these creators?
 - Est-ce que tu suis des créateurs de contenu centrés sur la nourriture ? Est-ce que tu suis leurs recommandations  ?
