@@ -126,7 +126,7 @@ Interviewee: Daniella
 Interviewer: Gabriela
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS/view?usp=drive_link)
+![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS)
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 2
