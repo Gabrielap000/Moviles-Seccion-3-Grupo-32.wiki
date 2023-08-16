@@ -57,8 +57,6 @@ h- Do you follow any kind of food content creator? And do you follow the recomme
 
 
 Safety Concerns:
-a. Are you familiar with navigation apps? - Es-tu familier avec les applications de navigation / les GPS ? 
-> a.1 If you are, which ones are you familiar with? - Si oui, lesquels ?
 
 b. What mode of transportation do you usually use to travel in Bogota? - Quels modes de transports utilises-tu habituellement à Bogota ?
 
@@ -81,12 +79,25 @@ f. Do you usually take your phone out when you are on the street? Est-ce que tu 
          
 g. In your opinion, how important is it to have access to information about dangerous areas in Bogota? À ton avis, à quel point c'est important de connaître les coins dangereux de Bogota ?
 
+g. Are you familiar with navigation apps? - Es-tu familier avec les applications de navigation / les GPS ? 
+> g.1 If you are, which ones are you familiar with? - Si oui, lesquels ?
+
 h. Are you aware of any existing safety-focused navigation apps in Bogota?  Connais-tu des applications de navigation GPS centrées sur la sécurité à Bogota ?
 > If you have, Si oui,
 
 > > h.1 Have you used any of them? Les as-tu déjà utilisées ?
 
 > > h.2 What are their names? Peux-tu me donner leurs noms ?
+
+> If you have not
+
+> > Would you add features to existing navigation apps regarding safety? 
+
+> > > If you would, what features would you add? 
+
+> > > Would you add features that only work on your phone, or should they be compatible with other devices (like airpods, watch, etc)
+
+> > > Would you use the app before you leave, or during your journey? 
 
 ## Interview Structure for Problem 3: Campus Interactive Map Application 
 
