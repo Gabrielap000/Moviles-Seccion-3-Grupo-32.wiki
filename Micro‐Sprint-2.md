@@ -77,13 +77,14 @@ h. Are you aware of any existing safety-focused navigation apps in Bogota?
 a. Can you share a recent experience when you had difficulty finding a specific location or building on campus? What steps did you take to try and navigate your way?
 
 b. How do you currently navigate the campus?
-> > b.1 What aspects of these methods work well for you, and what do you find frustrating?
+> b.1 What aspects of these methods work well for you, and what do you find frustrating?
 
 c. What are the most frustrating aspects of navigating the campus?
 
 d. Have you used any digital navigation tools or apps for other purposes?
-> > d.1 What do you like or dislike about these apps?
-> > d.2 Are there any features from those apps that you think could be beneficial for navigating our campus?
+> d.1 What do you like or dislike about these apps?
+
+> d.2 Are there any features from those apps that you think could be beneficial for navigating our campus?
 
 e. If you could design an ideal campus navigation app, what features would it have?
 
