@@ -9,11 +9,15 @@
 4) Locating Store in Safe Places with Good Prices for Specific Products
 
 # Interview Structure
-Introduction (applies to all 4 problems): 
+Introduction (applies to all 4 problems):
 
-a. Can you please introduce yourself and share your background? - Peux-tu te présenter et partager ton expérience ?
+a. Present yourself
 
-b. Are you currently residing in Bogota, or else, have you visited the city before? - Vis-tu à Bogota en ce moment, ou sinon, as-tu déjà visité la ville auparavent ?
+b. Explain the purpose, the academic reason, and get permission for the interview. [consentimiento informado]
+
+c. Can you please introduce yourself and share your background? - Peux-tu te présenter et partager ton expérience ?
+
+d. Are you currently residing in Bogota, or else, have you visited the city before? - Vis-tu à Bogota en ce moment, ou sinon, as-tu déjà visité la ville auparavent ?
 
 ## Interview Structure for Problem 1: University Gastronomic Offer
 
