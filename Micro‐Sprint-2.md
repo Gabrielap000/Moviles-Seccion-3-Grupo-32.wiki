@@ -78,7 +78,7 @@ a. Can you share a recent experience when you had difficulty finding a specific 
 
 b. How do you currently navigate the campus?
 
-> b.1 What aspects of these methods work well for you, and what do you find frustrating?
+> b.1 What aspects of these methods work well for you?
 
 c. What are the most frustrating aspects of navigating the campus?
 
