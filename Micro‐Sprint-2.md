@@ -26,7 +26,7 @@ The interview will have the following questions:
 a- Do you have any food preference or restriction? - As-tu des préférences ou des restrictions alimentaires ?
 >a.1 If you have any restriction: How easy it's for you to find a gastronomic offer with this limitation?
  
-b- Have you ever found food that reminds you of the food you had at home?  - Est-ce que tu as déjà trouvé de la nourriture qui te rappelle chez toi ou que tu préfères ?
+b- Have you ever found food that reminds you of the food you had at home?  - Est-ce que tu as déjà trouvé de la nourriture qui te rappelle chez toi ?
 
 
 c- How could you describe your process of adapting to eat in this sector or nearby the University?
