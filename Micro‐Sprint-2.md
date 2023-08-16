@@ -138,7 +138,6 @@ Interviewee: Lucas
 Interviewer: Gabriela
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS/view?usp=drive_link)
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 3
@@ -151,28 +150,24 @@ Interviewer: Gabriela
 [Link to Interview 4]()
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS/view?usp=drive_link)
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 5
 [Link to Interview 5]()
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS/view?usp=drive_link)
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 6
 [Link to Interview 6]()
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS/view?usp=drive_link)
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 7
 [Link to Interview 7]()
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS/view?usp=drive_link)
 4 times the "What", "How", "Why" methodology pero interview
 
 # Journey Maps
