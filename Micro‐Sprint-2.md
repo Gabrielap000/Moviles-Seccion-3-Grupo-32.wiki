@@ -19,27 +19,28 @@ b. Are you currently residing in Bogota, or else, have you visited the city befo
 
 The interview will have the following questions:
 
-1- Do you have any food preference or restriction ? - As-tu des préférences ou des restrictions alimentaires ?
-
-2- Have you ever found food that reminds you of the food you had at home or it's more of your liking?  - Est-ce que tu as déjà trouvé de la nourriture qui te rappelle chez toi ou que tu préfères ?
+a- Do you have any food preference or restriction? - As-tu des préférences ou des restrictions alimentaires ?
+>a.1 If you have any restriction: How easy it's for you to find a gastronomic offer with this limitation?
+ 
+b- Have you ever found food that reminds you of the food you had at home or it's more of your liking?  - Est-ce que tu as déjà trouvé de la nourriture qui te rappelle chez toi ou que tu préfères ?
 !!! I don't understand the 'is more of your liking part'
 
-3- How could you describe your process of adapting to eat in this sector or nearby the University?
+c- How could you describe your process of adapting to eat in this sector or nearby the University?
 - Comment décrirais-tu ton processus d'adaptation à la nourriture du campus et des alentours ?
 
-4- Are you interested on expanding your horizons with food without leaving the area around the University?
+d- Are you interested on expanding your horizons with food without leaving the area around the University?
 - Est-ce que ça t'intéresse de tester des nouvelles choses, culinairement parlant, sans quitter le campus ? (ou est-ce que tu as déjà trouvé ce qu'il te faut) 
 
-5- What percentage of the food offer do you think you know around the University?
+e- What percentage of the food offer do you think you know around the University?
 - Tu dirais que tu connais environ quel pourcentage des offres de restauration autour du campus ?
 
-6- What process do you follow if you want to try a new gastronomic option?
+f- What process do you follow if you want to try a new gastronomic option?
 - Lorsque tu as envie de tester une nouvelle option gastronomique, comment tu fais/quelle méthode tu emploies ?
 
-7- How crowded is your favorite restaurant? And what implications does it have?
+g- How crowded is your favorite restaurant? And what implications does it have?
 - Ton restaurant préféré est-il souvent bondé ? Quelles en sont les implications pour toi ?
 
-8- Do you follow any kind of food content creator? And do you follow the recommendations made by these creators?
+h- Do you follow any kind of food content creator? And do you follow the recommendations made by these creators?
 - Est-ce que tu suis des créateurs de contenu centrés sur la nourriture ? Est-ce que tu suis leurs recommandations  ?
 
 
