@@ -58,14 +58,14 @@ h- Do you follow any kind of food content creator? And do you follow the recomme
 
 Safety Concerns:
 
-b. What mode of transportation do you usually use to travel in Bogota? - Quels modes de transports utilises-tu habituellement à Bogota ?
+a. What mode of transportation do you usually use to travel in Bogota? - Quels modes de transports utilises-tu habituellement à Bogota ?
 
-c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? - Lorsque tu veux te rendre quelque part sans connaître le chemin pour t'y rendre, comment choisis-tu quel moyen de transport utiliser et comment planifies-tu ton itinéraire ?
+b. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? - Lorsque tu veux te rendre quelque part sans connaître le chemin pour t'y rendre, comment choisis-tu quel moyen de transport utiliser et comment planifies-tu ton itinéraire ?
 
-d. Do you have safety concerns in Bogota from what you have heard? Est-ce que tu es inquiet pour ta sécurité après ce que tu as entendu sur Bogota ?
-> d.1 If you have, what are they? Si oui, qu'est-ce qui t'inquiète ?
+c. Do you have safety concerns in Bogota from what you have heard? Est-ce que tu es inquiet pour ta sécurité après ce que tu as entendu sur Bogota ?
+> c.1 If you have, what are they? Si oui, qu'est-ce qui t'inquiète ?
 
-e. Have you ever felt unsafe while navigating through Bogota? T'es-tu déjà senti pas en sécurité en te balandant à Bogota ? 
+d. Have you ever felt unsafe while navigating through Bogota? T'es-tu déjà senti pas en sécurité en te balandant à Bogota ? 
 
 > If you have felt unsafe, please answer the following questions: Si oui, merci de répondre aux questions suivantes:
 
@@ -75,9 +75,9 @@ e. Have you ever felt unsafe while navigating through Bogota? T'es-tu déjà sen
 
 > > d.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)? Dans quel quartier de Bogota te trouvais-tu ?
 
-f. Do you usually take your phone out when you are on the street? Est-ce que tu sors ton téléphone lorsque tu es dans la rue ?
+e. Do you usually take your phone out when you are on the street? Est-ce que tu sors ton téléphone lorsque tu es dans la rue ?
          
-g. In your opinion, how important is it to have access to information about dangerous areas in Bogota? À ton avis, à quel point c'est important de connaître les coins dangereux de Bogota ?
+f. In your opinion, how important is it to have access to information about dangerous areas in Bogota? À ton avis, à quel point c'est important de connaître les coins dangereux de Bogota ?
 
 g. Are you familiar with navigation apps? - Es-tu familier avec les applications de navigation / les GPS ? 
 > g.1 If you are, which ones are you familiar with? - Si oui, lesquels ?
