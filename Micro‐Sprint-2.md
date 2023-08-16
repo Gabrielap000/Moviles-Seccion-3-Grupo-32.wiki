@@ -11,29 +11,36 @@
 # Interview Structure
 Introduction (applies to all 4 problems): 
 
-a. Can you please introduce yourself and share your background? 
+a. Can you please introduce yourself and share your background? - Peux-tu te présenter et partager ton expérience ?
 
-b. Are you currently residing in Bogota, or have you visited the city before?
+b. Are you currently residing in Bogota, or else, have you visited the city before? - Vis-tu à Bogota en ce moment, ou sinon, as-tu déjà visité la ville auparavent ?
 
 ## Interview Structure for Problem 1: University Gastronomic Offer
 
 The interview will have the following questions:
 
-1- Do you have any food preference, or you have any restriction regarding food?
+1- Do you have any food preference or restriction ? - As-tu des préférences ou des restrictions alimentaires ?
 
-2- Have you ever found food that fits more to the food you had at home or it's more of your liking?
+2- Have you ever found food that reminds you of the food you had at home or it's more of your liking?  - Est-ce que tu as déjà trouvé de la nourriture qui te rappelle chez toi ou que tu préfères ?
+!!! I don't understand the 'is more of your liking part'
 
 3- How could you describe your process of adapting to eat in this sector or nearby the University?
+- Comment décrirais-tu ton processus d'adaptation à la nourriture du campus et des alentours ?
 
 4- Are you interested on expanding your horizons with food without leaving the area around the University?
+- Est-ce que ça t'intéresse de tester des nouvelles choses, culinairement parlant, sans quitter le campus ? (ou est-ce que tu as déjà trouvé ce qu'il te faut) 
 
-5- What percentage of the food offer do you know around the University?
+5- What percentage of the food offer do you think you know around the University?
+- Tu dirais que tu connais environ quel pourcentage des offres de restauration autour du campus ?
 
 6- What process do you follow if you want to try a new gastronomic option?
+- Lorsque tu as envie de tester une nouvelle option gastronomique, comment tu fais/quelle méthode tu emploies ?
 
 7- How crowded is your favorite restaurant? And what implications does it have?
+- Ton restaurant préféré est-il souvent bondé ? Quelles en sont les implications pour toi ?
 
-8- Do follow any kind of food content creator? And do you follow the recommendations made by these creators?
+8- Do you follow any kind of food content creator? And do you follow the recommendations made by these creators?
+- Est-ce que tu suis des créateurs de contenu centrés sur la nourriture ? Est-ce que tu suis leurs recommandations  ?
 
 
 
@@ -41,94 +48,102 @@ The interview will have the following questions:
 
 
 Safety Concerns:
-a. Are you familiar with navigation apps? 
-> a.1 If you are, which ones are you familiar with? 
+a. Are you familiar with navigation apps? - Es-tu familier avec les applications de navigation / les GPS ? 
+> a.1 If you are, which ones are you familiar with? - Si oui, lesquels ?
 
-b. What mode of transportation do you usually use to travel in Bogota?
+b. What mode of transportation do you usually use to travel in Bogota? - Quels modes de transports utilises-tu habituellement à Bogota ?
 
-c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? 
+c. When you want to go somewhere but you don't know how to get there, how do you choose which transportation you are going to use and how do you plan your itinerary? - Lorsque tu veux te rendre quelque part sans connaître le chemin pour t'y rendre, comment choisis-tu quel moyen de transport utiliser et comment planifies-tu ton itinéraire ?
 
-d. Do you have safety concerns in Bogota from what you have heard?
-> d.1 If you have, what are they? 
+d. Do you have safety concerns in Bogota from what you have heard? Est-ce que tu es inquiet pour ta sécurité après ce que tu as entendu sur Bogota ?
+> d.1 If you have, what are they? Si oui, qu'est-ce qui t'inquiète ?
 
-e. Have you ever felt unsafe while navigating through Bogota? 
+e. Have you ever felt unsafe while navigating through Bogota? T'es-tu déjà senti pas en sécurité en te balandant à Bogota ? 
 
-> If you have felt unsafe, please answer the following questions: 
+> If you have felt unsafe, please answer the following questions: Si oui, merci de répondre aux questions suivantes:
 
-> > d.1 Could you share any experiences? 
+> > d.1 Could you share some experiences? Peux-tu partager ton expérience ?
 
-> > d.2 How were you navigating when you felt unsafe (in a car, in transmilenio, walking, in taxi, etc)?
+> > d.2 How were you navigating when you felt unsafe (in a car, in transmilenio, walking, in taxi, etc)? Quels moyens de transport utilisais-tu ? (voiture, bus, marche, taxi, etc)?
 
-> > d.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)?
+> > d.3 In which parts of Bogota have you felt unsafe (Rosales, Teusaquillo, Unicentro)? Dans quel quartier de Bogota te trouvais-tu ?
 
-f. Do you usually take your phone out when you are on the street?
+f. Do you usually take your phone out when you are on the street? Est-ce que tu sors ton téléphone lorsque tu es dans la rue ?
          
-g. In your opinion, how important is it to have access to information about dangerous areas in Bogota? 
+g. In your opinion, how important is it to have access to information about dangerous areas in Bogota? À ton avis, à quel point c'est important de connaître les coins dangereux de Bogota ?
 
-h. Are you aware of any existing safety-focused navigation apps in Bogota? 
-> If you have, 
+h. Are you aware of any existing safety-focused navigation apps in Bogota?  Connais-tu des applications de navigation GPS centrées sur la sécurité à Bogota ?
+> If you have, Si oui,
 
-> > h.1 Have you used any of them? 
+> > h.1 Have you used any of them? Les as-tu déjà utilisées ?
 
-> > h.2 What are their names? 
+> > h.2 What are their names? Peux-tu me donner leurs noms ?
 
 ## Interview Structure for Problem 3: Campus Interactive Map Application 
 
-a. Can you share a recent experience when you had difficulty finding a specific location or building on campus? What steps did you take to try and navigate your way?
+a. Can you share a recent experience where you had difficulty finding a specific location or building on campus? What steps did you take to try and navigate your way?
+Peux-tu me partager une expérience récente où tu as eu du mal à trouver un endroit précis ou un batîment au sein du campus ? 
+Par quelles étapes es-tu passé pour essayer de trouver ton chemin ?
 
-b. How do you currently navigate the campus?
+b. How do you currently navigate the campus? En ce moment, comment tu fais pour te retrouver dans le campus ?
 
-> b.1 What aspects of these methods work well for you?
+> b.1 What aspects of these methods work well for you? Quels en sont les aspects qui marchent vraiment bien pour toi ?
 
-c. What are the most frustrating aspects of navigating the campus?
+c. What are the most frustrating aspects of navigating the campus? Quels sont les aspects les plus frustrants de la navigation du campus?
 
-d. Have you used any digital navigation tools or apps for other purposes?
+d. Have you used any digital navigation tools or apps for other purposes? As-tu déjà utilisé des outils ou des applications de navigation GPS pour d'autres raisons ?
 
-> d.1 What do you like or dislike about these apps?
+> d.1 What do you like or dislike about these apps? Qu'est-ce que tu aimes et n'aimes pas à propros de ces applications ?
 
-> d.2 Are there any features from those apps that you think could be beneficial for navigating our campus?
+> d.2 Are there any features from those apps that you think could be beneficial for navigating our campus? Vois-tu certaines fonctionnalités de ces applis qui pourraient être utiles pour te repérer dans le campus ?
 
-e. If you could design an ideal campus navigation app, what features would it have?
+e. If you could design an ideal campus navigation app, what features would it have? Si tu pouvais designer une appli de cartographie idéale, quelles fonctionnalités aurait-elle ?
 
-f. How important is it for you that the app is user-friendly and accessible to everyone, including individuals with different levels of tech-savviness or accessibility needs?
+f. How important is it for you that the app is user-friendly and accessible to everyone, including individuals with different levels of tech-savviness or accessibility needs? A quel point c'est important pour toi que l'appli soit user-friendly et accessible à tous, c'est-à-dire en incluant des personnes peu habituées à la technologie et des personnes ayant différents handicaps nécessitant de l'accessibilité ?
 
 
 ## Interview Structure for Problem 4: Locating Store in Safe Places with Good Prices for Specific Products
 
 
-a. Can you briefly describe your typical shopping habits? Do you usually order online or do you prefer in store?
+a. Can you briefly describe your typical shopping habits? Do you usually order online or do you prefer to buy in store?
+Peux-tu rapidement décrire tes habitudes d'achat ? Tu commandes plutôt en ligne ou tu préfères plutôt aller en magasin ?
 
-> a.1. If online: Why do you like online shopping? What do you dislike about it?
+> a.1. If online: Why do you like online shopping? What do you dislike about it? Pourquoi tu aimes faire des achats en ligne ? Qu'est-ce que tu n'apprécies pas ?
 
-> a.2. If in store: What do you like about in store shopping? What do you dislike?
+> a.2. If in store: What do you like about in store shopping? What do you dislike?  Pourquoi tu aimes faire des achats en magasin ? Qu'est-ce que tu n'apprécies pas ?
 
-b. Is there anything you frequently shop for?
+b. Is there anything you frequently shop for? Est-ce qu'il y a des choses que tu rachètes régulièrement?
 
-c. When shopping at stores what are the most important qualities for you?
-> c.1. If mention location: Do you like walking to and from? Or using a car or taxi or uber? How big of a factor is this?
+c. When shopping at stores what are the most important qualities in order for you to choose a store ? Quand tu fais des achats en magasin, quelles sont les choses les plus importantes dans le choix du magasin ?
+> c.1. If mention location: Do you like walking to and from? Or using a car or taxi or uber? How big of a factor is this? Aimes-tu marcher jusqu'au magasin ? Préfères-tu t'y rendre en transport ?
 
-> > c.1.1. Is your choice usually for connivence and because you don't know another store?
+> > c.1.1. Is your choice usually for convinience and because you don't know another store? Est-ce que tu choisis souvent un magasin parce que c'est pratique et que tu n'en connais pas d'autre ?
 
-> c.2. If mentioned price: How important is price comparision between stores or brands of same product? How important is the low price for your store selection?
+> c.2. If mentioned price: How important is price comparison between stores or brands that sell the same products? How important is the low price for your store selection? Quelle importance accordes-tu à la comparaison des prix entre les magasins ou marques qui vendent les mêmes produits ? A quel point les prix importent-ils ton choix de magasin ?
 
-d. How important is the safety of the area around the store? How big of an area of safety do you care about?
+d. How important is the safety of the area around the store? How big of an area of safety do you care about? Est-ce que c'est important pour toi que le quartier soit sécurisé ? A quelle échelle ? (rue, bloc, quartier)
 
-e. If you like a place specifically would you recommend it to a friend, family, or online groups?
+e. If you like a place specifically would you recommend it to a friend, family, or online groups? S'il y a un endroit que tu aimes beaucoup le recommanderais-tu à tes amis, ta famille ou des groupes en ligne ?
 
-> If yes: Which are the key factores for a store to get recommend?
+> If yes: Which are the key factors for you to recommend a store or for a store to get recommended? Quels sont les points importants pour que tu recommandes / qu'un magasin soit recommandé?
 
-f. When you need something and you don't know where to buy it how do you usually get to a store or marketplace to buy it from?
-> f.1. If said asked friends/family/groups for help: Are these people usually more knowledgeable than you? Who do you trust more
+f. When you need something and you don't know where to buy it how do you usually find a store or marketplace to buy it from?
+Quand tu as besoin de quelque chose rapidement et que tu ne sais pas où l'acheter, comment fais-tu habituellement pour trouver un magasin ou centre commercial pour l'acheter?
 
-> f.2. If said look for place online: Where do you look online? How accurate is it usually?
+> f.1. If mentionned asking friends/family/groups for help: Are these people usually more knowledgeable than you? Who do you trust more
+Ces gens s-y connaissent-ils mieux que toi ? En qui as-tu le plus confiance ?
+ 
+> f.2. If mentionned looking for places online: Where and how do you look online? How accurate are usually the propositions ? Comment fais-tu tes recherches ?  quel point les résultats sont ils adéquats?
 
-> > f.2.1. Have you had issues with places recommended online?
+> > f.2.1. Have you had issues with places recommendeded online? As-tu déjà eu des problèmes avec des magasins recommandés en ligne ?
 
-> f.3. If said order online: Where do you order from and how long does it usually take? Have you had cases where you can't wait?
+> f.3. If mentionned ordering online: Where do you order from and how long does it usually take to deliver the products ? Have you had cases where you couldn't afford the required waiting time ?
+Où fais-tu tes commandes et combien de temps prend la livraison en général ? Est-ce que ça t'es déjà arrivé de ne pas pouvoir te permettre d'attendre le temps recquis ?
 
-> > f.3.1. If yes: What have you done in those cases?
+> > f.3.1. If yes: What have you done in those cases? Qu'as-tu fais dans ces cas-là ?
 
 g. Thank you so much for your time, is there anything else you'd like to mention that wasn't addressed in any of the questions?
+Merci beaucoup pour le temps que tu as accordé à cette interview, est-ce qu'il y a d'autres choses que tu voudrais mentioner ou qui n'a pas été abordé dans les questions ?
 
 # Interview Summary
 
