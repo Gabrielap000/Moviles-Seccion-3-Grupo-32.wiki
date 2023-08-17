@@ -13,7 +13,7 @@ Introduction (applies to all 4 problems):
 
 a. Present yourself
 
-b. Explain the purpose, the academic reason, and get permission for the interview. [consent form : https://docs.google.com/document/d/1uZqWQbow88n5ajTBtcBzw53foQBE9S2h/edit?usp=drive_link&ouid=105793668392857994984&rtpof=true&sd=true]
+b. Explain the purpose, the academic reason, and get permission for the interview. [consent form]( https://docs.google.com/document/d/1uZqWQbow88n5ajTBtcBzw53foQBE9S2h/edit?usp=drive_link&ouid=105793668392857994984&rtpof=true&sd=true)
 
 c. Can you please introduce yourself and share your background? - Peux-tu te présenter et partager ton expérience ?
 
