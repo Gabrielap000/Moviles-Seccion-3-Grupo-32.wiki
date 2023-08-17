@@ -207,7 +207,7 @@ Interviewer: Juan Felipe
 Interviewee: Itzell Arredondo
 Interviewer: Gustavo Tabima
 [Link to Interview 4](https://drive.google.com/drive/u/1/folders/1xOTrNoD8eBAIm29f5cJ2lu7xPIYn8MNM)
-[What, How, Why Itzell] (https://imgur.com/lQIbdhC)
+![whathowwhywhointerview4] (https://imgur.com/lQIbdhC)
 
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
