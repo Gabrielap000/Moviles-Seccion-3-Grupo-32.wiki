@@ -24,6 +24,7 @@ d. Are you currently residing in Bogota, or else, have you visited the city befo
 The interview will have the following questions:
 
 a- Do you have any food preference or restriction? - As-tu des préférences ou des restrictions alimentaires ?
+
 >a.1 If you have any restriction: How easy it's for you to find a gastronomic offer with this limitation?
  
 b- Have you ever found food that reminds you of the food you had at home?  - Est-ce que tu as déjà trouvé de la nourriture qui te rappelle chez toi ?
@@ -203,7 +204,10 @@ Interviewer: Juan Felipe
 ![whathowwhywhointerview3](https://drive.google.com/uc?export=view&id=12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS)
 
 ## Interview 4
-[Link to Interview 4]()
+Interviewee: Itzell Arredondo
+Interviewer: Gustavo Tabima
+[Link to Interview 4](https://drive.google.com/drive/u/1/folders/1xOTrNoD8eBAIm29f5cJ2lu7xPIYn8MNM)
+[What, How, Why Itzell] (https://imgur.com/lQIbdhC)
 
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
