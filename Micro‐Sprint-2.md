@@ -196,7 +196,7 @@ Interviewer: Gabriela
 ## Interview 3
 [Link to Interview 3](https://drive.google.com/file/d/16VvxYGOn3pDocaIT_oHARrYC72UzJDjA/view?usp=drive_link)
 
-Interviewee: Hannah
+Interviewee: Hannah Guckenbiehl
 
 Interviewer: Juan Felipe
 
