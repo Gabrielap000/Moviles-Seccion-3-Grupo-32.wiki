@@ -239,7 +239,7 @@ Interviewer: César Luis Moreno González
 
 # Journey Maps
 
-2 Pictures
+![cjm1](https://drive.google.com/file/d/1K30hmzRgezlqfIZW-85ZzeqSZcMFD15r/view?usp=drive_link)
 
 # Brainstorming Process
 
