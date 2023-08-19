@@ -261,7 +261,36 @@ Interviewer: Gwen
 
 # Brainstorming Process
 
-Explanation
+In the meeting on August 19, 2023, several problem areas were discussed, along with potential solutions related to the university's gastronomic offerings, identifying safe zones in Bogotá and their routes, a campus interactive map application, and locating stores in safe places with good prices for specific products.
+
+The meeting started at 12:30 and progressed through various stages of discussion and decision-making:
+
+**1. Categories Definition:**
+From 12:30 to 12:45, a meeting was held to define key solution categories: "The rational choice," "the most likely to delight," "The Darling," and "The long shot."
+
+**2. Initial Ideation:**
+Subsequently, from 12:45 to 13:09, a brainstorming session took place where participants generated preliminary ideas for each of the mentioned categories.
+
+**3. "The Rational Choice":**
+At 13:10, proposals in the "The rational" category were discussed, leading to the conclusion that the most logical solution would be an interactive map displaying information about nearby places, especially restaurants, including prices and types of food, based on student recommendations.
+
+**4. "The Most Likely to Delight":**
+From 13:16 to 13:27, proposals in the "The most likely to delight" category were evaluated. It was decided that an effective strategy could involve issuing vouchers to incentivize people to visit nearby eateries, including those with lower demand.
+
+**5. Exploration within "The Most Likely to Delight":**
+Between 13:27 and 13:30, possible additions to the "The most likely to delight" strategy were discussed, although no specific agreement was reached.
+
+**6. "The Darling":**
+In the segment from 13:30 to 13:41, proposals in the "The Darling" category were analyzed. Three standout solutions were selected: an easy-to-use application for the community, a heat map showing the safest zones in Bogotá, and a star-based recommendation system for restaurants near the university.
+
+**7. "The Long Shot":**
+From 13:41 to 13:48, proposals in the "The long shot" category were discussed. It was decided that the riskiest option would be to develop an advanced application that addresses all four identified problem areas or an application that provides precise calculations for the safest routes in Bogotá.
+
+**Final Solution Discussion:**
+At 13:50, a discussion began to select the most suitable solution for the team to develop a prototype. However, it was decided to take a break due to the extended time spent on previous discussions. Further deliberation on the solution was deferred to a later time.
+
+**Conclusions**
+falt :D
 
 # Video Prototype
 
