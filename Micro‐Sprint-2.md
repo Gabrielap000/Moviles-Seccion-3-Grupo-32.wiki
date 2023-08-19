@@ -8,8 +8,6 @@
 
 4) Locating Store in Safe Places with Good Prices for Specific Products
 
->  You Can check the interview's Briefings here: [Interviews Important Clips](https://drive.google.com/file/d/1KGMUlye0yDfV6p8MXLdmsDC4Dx0Vvo5B/view?usp=sharing)
-
 # Interview Structure
 Introduction (applies to all 4 problems):
 
@@ -170,7 +168,7 @@ Merci beaucoup pour le temps que tu as accordé à cette interview, est-ce qu'il
 
 # Interview Summary
 
-Link to the audio summary
+[Link to the audio summary](https://drive.google.com/file/d/1KGMUlye0yDfV6p8MXLdmsDC4Dx0Vvo5B/view?usp=drive_link)
 
 # Interviews
 ## Interview 1
