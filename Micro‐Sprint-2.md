@@ -226,10 +226,13 @@ Interviewer: César Luis Moreno González
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 6
-[Link to Interview 6]()
+Interviewee: Niels
+Interviewer: Juan Martin Santos
+
+[Link to Interview 6](https://drive.google.com/file/d/1TU0qGGE_YWmicOFgoZ4w2NpLfL5MZ3Ap/view?usp=drive_link)
 
 ### Complete Situations
-4 times the "What", "How", "Why" methodology pero interview
+![What How Why Who](https://drive.google.com/uc?export=view&id=18A_fT1MiJNDAqZjCBqzEBhWWsEJDP9DO)
 
 ## Interview 7
 [Link to Interview 7]()
