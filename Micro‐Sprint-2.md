@@ -179,9 +179,7 @@ Interviewee: Daniella
 Interviewer: Gabriela
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/file/d/1jOWnhMDM036BxOjYvM8OAC-I6aaz0xH5/view?usp=drive_link)
-
-4 times the "What", "How", "Why" methodology pero interview
+![whathowwhywhointerview1](https://drive.google.com/uc?export=view&id=1jOWnhMDM036BxOjYvM8OAC-I6aaz0xH5)
 
 ## Interview 2
 [Link to Interview 2](https://drive.google.com/file/d/1JQIeMaLEGrGrNg87J8crrbIbuJi0o-K-/view?usp=drive_link)
@@ -191,7 +189,7 @@ Interviewee: Lucas
 Interviewer: Gabriela
 
 ### Complete Situations
-![whathowwhywhointerview3](https://drive.google.com/file/d/1fCQR-H1B7wiY-roPpkkBgkSzErWEoyO0/view?usp=drive_link)
+![whathowwhywhointerview2](https://drive.google.com/uc?export=view&id=1fCQR-H1B7wiY-roPpkkBgkSzErWEoyO0)
 
 ## Interview 3
 [Link to Interview 3](https://drive.google.com/file/d/16VvxYGOn3pDocaIT_oHARrYC72UzJDjA/view?usp=drive_link)
@@ -211,11 +209,9 @@ Interviewer: Gustavo Tabima
 
 [Link to Interview 4](https://drive.google.com/file/d/1GCmVJoDvjSkkeUhb-ZtHqcGW5ICoykeH/view?usp=drive_link)
 
-
+### Complete Situations
 ![whathowwhywhointerview4](https://drive.google.com/uc?export=view&id=1VReBsCOYGCgEvFUfCmoxow-7PLYB_DLq)
 
-### Complete Situations
-4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 5
 
@@ -238,6 +234,7 @@ Interviewer: Juan Martin Santos
 [Link to Interview 6](https://drive.google.com/file/d/1TU0qGGE_YWmicOFgoZ4w2NpLfL5MZ3Ap/view?usp=drive_link)
 
 ### Complete Situations
+
 ![What How Why Who](https://drive.google.com/uc?export=view&id=18A_fT1MiJNDAqZjCBqzEBhWWsEJDP9DO)
 
 ## Interview 7
@@ -248,10 +245,10 @@ Interviewer: Gwen
 
 [Link to Interview 7](https://drive.google.com/file/d/1eZGB85H2VTlG9Kx-cv-H4s2zHl1m3CAI/view?usp=drive_link)
 
-![whathowwhywhointerview7](https://drive.google.com/file/d/1mcqXebUcycxqbfoWyG-dcpS9E5O8SuOv/view?usp=drive_link)
+
 
 ### Complete Situations
-4 times the "What", "How", "Why" methodology pero interview
+![whathowwhywhointerview7](https://drive.google.com/uc?export=view&id=1mcqXebUcycxqbfoWyG-dcpS9E5O8SuOv)
 
 # Journey Maps
 
