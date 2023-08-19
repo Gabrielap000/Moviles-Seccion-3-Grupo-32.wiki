@@ -250,7 +250,7 @@ Interviewer: Gwen
 
 [Link to Interview 7](https://drive.google.com/file/d/1eZGB85H2VTlG9Kx-cv-H4s2zHl1m3CAI/view?usp=drive_link)
 
-![whathowwhywhointerview4](https://drive.google.com/file/d/1mcqXebUcycxqbfoWyG-dcpS9E5O8SuOv/view?usp=drive_link)
+![whathowwhywhointerview7](https://drive.google.com/file/d/1mcqXebUcycxqbfoWyG-dcpS9E5O8SuOv/view?usp=drive_link)
 
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
