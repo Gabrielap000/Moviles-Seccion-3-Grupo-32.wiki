@@ -222,9 +222,11 @@ Interviewer: Gustavo Tabima
 Interviewee: Sebastián Martínez
 
 Interviewer: César Luis Moreno González
+
 [Link to Interview 5](https://drive.google.com/file/d/1hQ5B8xc5WahQP9PULUxi2Nx-iMePr-rF/view?usp=drive_link)
 
 ### Complete Situations
+
 4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 6
@@ -246,7 +248,9 @@ Interviewer: Juan Martin Santos
 
 # Journey Maps
 
-![CJM1](https://drive.google.com/uc?export=view&id=1K30hmzRgezlqfIZW-85ZzeqSZcMFD15r/view?usp=drive_link)
+
+![CJM1](https://drive.google.com/uc?export=view&id=1K30hmzRgezlqfIZW-85ZzeqSZcMFD15r)
+
 
 
 
