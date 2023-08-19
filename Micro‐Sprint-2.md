@@ -190,9 +190,6 @@ Interviewee: Lucas
 
 Interviewer: Gabriela
 
-### Complete Situations
-4 times the "What", "How", "Why" methodology pero interview
-
 ## Interview 3
 [Link to Interview 3](https://drive.google.com/file/d/16VvxYGOn3pDocaIT_oHARrYC72UzJDjA/view?usp=drive_link)
 
