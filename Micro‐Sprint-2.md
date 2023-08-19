@@ -228,8 +228,8 @@ Interviewer: César Luis Moreno González
 [Link to Interview 5](https://drive.google.com/file/d/1hQ5B8xc5WahQP9PULUxi2Nx-iMePr-rF/view?usp=drive_link)
 
 ### Complete Situations
+![whathowwhywhointerview3](https://drive.google.com/uc?export=view&id=1iG3_F_4_Al1YOx8_mCBcCDjcuU-47Q6j)
 
-4 times the "What", "How", "Why" methodology pero interview
 
 ## Interview 6
 
