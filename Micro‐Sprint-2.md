@@ -179,7 +179,7 @@ Interviewee: Daniella
 Interviewer: Gabriela
 
 ### Complete Situations
-![whathowwhywho](https://drive.google.com/uc?export=view&id=12x9sMAZ0YLpHGYeIyUKWE_X-92X3y5cS)
+![whathowwhywho](https://drive.google.com/file/d/1jOWnhMDM036BxOjYvM8OAC-I6aaz0xH5/view?usp=drive_link)
 
 4 times the "What", "How", "Why" methodology pero interview
 
