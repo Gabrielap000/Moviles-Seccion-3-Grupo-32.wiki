@@ -241,7 +241,12 @@ Interviewer: Juan Martin Santos
 ![What How Why Who](https://drive.google.com/uc?export=view&id=18A_fT1MiJNDAqZjCBqzEBhWWsEJDP9DO)
 
 ## Interview 7
-[Link to Interview 7]()
+
+Interviewee: Salvador
+
+Interviewer: Gwen
+
+[Link to Interview 7](https://drive.google.com/file/d/1eZGB85H2VTlG9Kx-cv-H4s2zHl1m3CAI/view?usp=drive_link)
 
 ### Complete Situations
 4 times the "What", "How", "Why" methodology pero interview
