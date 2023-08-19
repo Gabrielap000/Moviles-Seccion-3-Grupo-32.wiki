@@ -248,7 +248,9 @@ Interviewer: Gwen
 
 
 ### Complete Situations
-![whathowwhywhointerview7](https://drive.google.com/file/d/1h4cXvuf_K2PUePPW0n8C3D4vdaBN6UuD/view?usp=drive_link)
+![What How Why Who](https://drive.google.com/uc?export=view&id=1h4cXvuf_K2PUePPW0n8C3D4vdaBN6UuD)
+
+
 
 # Journey Maps
 
