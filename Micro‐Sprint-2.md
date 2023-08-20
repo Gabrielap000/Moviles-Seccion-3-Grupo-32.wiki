@@ -257,7 +257,9 @@ Interviewer: Gwen
 
 ![CJM1](https://drive.google.com/uc?export=view&id=1K30hmzRgezlqfIZW-85ZzeqSZcMFD15r)
 
-![CJM2](https://drive.google.com/file/d/12sHRb6VeQdKK1byKBIbVDSZuU24awcge/view?usp=sharing)
+![CJM2](https://drive.google.com/drive/u/2/folders/1hhtNQLGWDqIYKPAEViXlEB8WJPWfQL7E)
+
+![Costumer Journey Map 2](https://drive.google.com/uc?export=view&id=1hhtNQLGWDqIYKPAEViXlEB8WJPWfQL7E)
 
 ![CJM2](https://drive.google.com/file/d/12sHRb6VeQdKK1byKBIbVDSZuU24awcge/view?usp=sharing)
 
