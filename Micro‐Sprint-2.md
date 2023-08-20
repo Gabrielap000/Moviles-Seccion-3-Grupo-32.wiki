@@ -259,9 +259,8 @@ Interviewer: Gwen
 
 ![CJM2](https://drive.google.com/drive/u/2/folders/1hhtNQLGWDqIYKPAEViXlEB8WJPWfQL7E)
 
-![Costumer Journey Map 2](https://drive.google.com/uc?export=view&id=1hhtNQLGWDqIYKPAEViXlEB8WJPWfQL7E)
+<img width="837" alt="CJM2" src="https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/53951143/24902576-56c9-4f25-ae8b-aa9e0d2037c1">
 
-![CJM2](https://drive.google.com/file/d/12sHRb6VeQdKK1byKBIbVDSZuU24awcge/view?usp=sharing)
 
 # Brainstorming Process
 
