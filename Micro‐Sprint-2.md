@@ -259,6 +259,8 @@ Interviewer: Gwen
 
 ![CJM2](https://drive.google.com/file/d/12sHRb6VeQdKK1byKBIbVDSZuU24awcge/view?usp=sharing)
 
+![CJM2](https://drive.google.com/file/d/12sHRb6VeQdKK1byKBIbVDSZuU24awcge/view?usp=sharing)
+
 # Brainstorming Process
 
 In the meeting on August 19, 2023, several problem areas were discussed, along with potential solutions related to the university's gastronomic offerings, identifying safe zones in Bogotá and their routes, a campus interactive map application, and locating stores in safe places with good prices for specific products.
