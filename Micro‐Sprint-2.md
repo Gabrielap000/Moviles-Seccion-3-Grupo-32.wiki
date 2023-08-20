@@ -290,7 +290,7 @@ From 13:41 to 13:48, proposals in the "The long shot" category were discussed. I
 **Final Solution Discussion:**
 At 13:50, a discussion began to select the most suitable solution for the team to develop a prototype. The state of the board at this moment in time can be pictured below. However, it was decided to take a break due to the extended time spent on previous discussions. Further deliberation on the solution was deferred to a later time.
 
-![board](https://drive.google.com/file/d/1ENRtXa2Zvpie7r7FuB4dGXexJPhMkPq8/view?usp=drive_link)
+![Board](https://drive.google.com/uc?export=view&id=1ENRtXa2Zvpie7r7FuB4dGXexJPhMkPq8)
 
 **Conclusions**
 The meeting on August 19, 2023, resulted in the selection of a solution for prototyping: the development of an interactive map to explore the university's gastronomic offerings. This decision was made during the meeting, and it was recognized as the most suitable approach to address the research problem. The team's focus shifted towards this project from 14:30 to 14:45, confirming their commitment to this innovative solution.
