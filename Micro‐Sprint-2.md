@@ -295,4 +295,4 @@ The meeting on August 19, 2023, resulted in the selection of a solution for prot
 
 # Video Prototype
 
-Link
+[Link](https://youtu.be/WfuXxgegDHw)
