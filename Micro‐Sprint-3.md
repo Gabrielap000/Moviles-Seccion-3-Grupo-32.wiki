@@ -16,6 +16,10 @@ Our brainstorming process was nourished by the process of this MS, picking perso
 **Gustavo Tabima:**
 ![EMAPGA](https://drive.google.com/uc?export=view&id=18hmjtTB3cWB3cHYyCSJ5aWJ4lDhLvWgQ)
 
+
+**Juan Felipe:**
+![EMAPJFP](https://drive.google.com/uc?export=view&id=1K6RTmf-U8MIlfSLwzQfHr1gapjbYfTKg)
+
 # Identification of YX personas
 
 # Description of selected solution
