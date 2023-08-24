@@ -16,5 +16,5 @@ Sub Grupo 2 [Dart]:
 * Gwenaëlle Ancel
 * Gustavo Tabima 
 
-![groupPic](https://drive.google.com/file/d/1wWElh1VmAWlLrgyksXY5yw20iB10Hx8Y/view?usp=sharing)
+![groupPic](https://drive.google.com/uc?export=view&id=1wWElh1VmAWlLrgyksXY5yw20iB10Hx8Y)
 
