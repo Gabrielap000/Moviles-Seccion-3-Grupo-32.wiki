@@ -21,5 +21,5 @@ Our brainstorming process was nourished by the process of this MS, picking perso
 ![EMAPJFP](https://drive.google.com/uc?export=view&id=1K6RTmf-U8MIlfSLwzQfHr1gapjbYfTKg)
 
 # Identification of YX personas
-
+![CYGP](https://drive.google.com/uc?export=view&id=1DGgw_UHPq31spnveTtge1hzRZMDFt45M)
 # Description of selected solution
