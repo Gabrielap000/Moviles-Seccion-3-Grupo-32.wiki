@@ -15,3 +15,6 @@ Sub Grupo 2 [Dart]:
 * Cesar Moreno
 * Gwenaëlle Ancel
 * Gustavo Tabima 
+
+![groupPic](https://drive.google.com/file/d/1wWElh1VmAWlLrgyksXY5yw20iB10Hx8Y/view?usp=sharing)
+
