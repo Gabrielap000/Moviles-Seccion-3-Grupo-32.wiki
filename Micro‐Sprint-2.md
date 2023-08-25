@@ -1,12 +1,16 @@
 # Selected Problems:
 
 1) University Gastronomic Offer
+This problem refers to finding the gastronomic offers near the university. For example finding a place open at a certain hour, or offers food that can fit dietary restrictions.
 
 2) Identifying Safe Zones in Bogotá and their Paths
+This problem is that Bogotá is unsafe so that some people don't know what the safe paths and placea re.
 
-3) Campus Interactive Map Application 
+3) Campus Interactive Map Application
+People don't know how to find certain buildings or places or a good path from one place to another.
 
 4) Locating Store in Safe Places with Good Prices for Specific Products
+Some products are hard to know what physicial stores sell them.
 
 # Interview Structure
 Introduction (applies to all 4 problems):
