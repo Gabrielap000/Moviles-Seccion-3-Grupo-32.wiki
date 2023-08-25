@@ -34,8 +34,7 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 ![EMAPJFP](https://drive.google.com/uc?export=view&id=1EzYEW-8LFTvJ29LnzEEHX5k0IQUs8VJ2)
 
 **César Moreno:**
-![EMAPJFP](https://drive.google.com/uc?export=view&id=1xLtpTlqPy3qJ8WXbFM9sQLByx1zFXkHG)
-
+![EMAPJFP](https://drive.google.com/uc?export=view&id=1N4D7DaMPLa8MRzVYLbJlTAUD3ddCRn90)
 
 **Juan Martin:**
 ![EMAPJMS](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
