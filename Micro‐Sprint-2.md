@@ -259,15 +259,11 @@ Interviewer: Gwen
 ![What How Why Who](https://drive.google.com/uc?export=view&id=1h4cXvuf_K2PUePPW0n8C3D4vdaBN6UuD)
 
 
-
 # Journey Maps
 
+![CJM1](https://drive.google.com/uc?export=view&id=1f99JOSEAWYQYNSTBfh4n1t1ooVHBV0nu)
 
-![CJM1](https://drive.google.com/uc?export=view&id=1K30hmzRgezlqfIZW-85ZzeqSZcMFD15r)
-
-![CJM2](https://drive.google.com/drive/u/2/folders/1hhtNQLGWDqIYKPAEViXlEB8WJPWfQL7E)
-
-<img width="837" alt="CJM2" src="https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/53951143/24902576-56c9-4f25-ae8b-aa9e0d2037c1">
+![CJM2](https://drive.google.com/uc?export=view&id=12sHRb6VeQdKK1byKBIbVDSZuU24awcge)
 
 
 # Brainstorming Process
