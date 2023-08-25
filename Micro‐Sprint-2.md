@@ -192,7 +192,7 @@ Interviewer: Gabriela
 ![whathowwhywhointerview2](https://drive.google.com/uc?export=view&id=1fCQR-H1B7wiY-roPpkkBgkSzErWEoyO0)
 
 ## Interview 3
-[Link to Interview 3](https://drive.google.com/file/d/16VvxYGOn3pDocaIT_oHARrYC72UzJDjA/view?usp=drive_link)
+[Link to Interview 3](https://drive.google.com/file/d/1KnIqV9UZ55Xi7FJ_AxdukgQE21HpWKWy/view?usp=drive_link)
 
 Interviewee: Hannah Guckenbiehl
 
