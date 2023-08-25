@@ -19,6 +19,8 @@ In the end we realized that the problem we are going to tackle is finding qualit
 **Juan Felipe:**
 ![EMAPJFP](https://drive.google.com/uc?export=view&id=1K6RTmf-U8MIlfSLwzQfHr1gapjbYfTKg)
 
+**César Moreno:**
+![EMAPJFP](https://drive.google.com/uc?export=view&id=1xLtpTlqPy3qJ8WXbFM9sQLByx1zFXkHG)
 # YX persona
 ![CYGP](https://drive.google.com/uc?export=view&id=1DGgw_UHPq31spnveTtge1hzRZMDFt45M)
 
