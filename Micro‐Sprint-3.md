@@ -22,7 +22,6 @@ In the end we realized that the problem we are going to tackle is finding qualit
 **César Moreno:**
 ![EMAPJFP](https://drive.google.com/uc?export=view&id=1xLtpTlqPy3qJ8WXbFM9sQLByx1zFXkHG)
 # YX persona
-![CYGP](https://drive.google.com/uc?export=view&id=1DGgw_UHPq31spnveTtge1hzRZMDFt45M)
-
+![CYGP](https://drive.google.com/uc?export=view&id=1uYhdRXslLrNo1CKNXzJm8QBJ2pzVrTo2)
 
 # Solution Description
