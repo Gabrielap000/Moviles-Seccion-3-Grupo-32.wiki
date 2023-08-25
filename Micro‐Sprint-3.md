@@ -37,3 +37,6 @@ In the end we realized that the problem we are going to tackle is finding qualit
 # Solution Description
 
 # Corrections from last sprint
+* Further explanation of problems
+* Fix interview link 3
+* Journey maps include improvement opportunity
