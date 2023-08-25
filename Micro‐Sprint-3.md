@@ -24,7 +24,7 @@ In the end we realized that the problem we are going to tackle is finding qualit
 
 
 **Juan Martin:**
-![EMAPJMS](https://drive.google.com/uc?export=view&id=1fwqkci0nOROcmnGecS0mRD_G7D1enGmg)
+![EMAPJMS](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
 
 
 # YX persona
