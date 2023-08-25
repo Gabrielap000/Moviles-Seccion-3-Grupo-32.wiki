@@ -26,18 +26,20 @@ At least this was what we though before Friday's class, during which we had a ch
 First of all lets acknowledge the reality that Bogotá as a whole is not a safe city, but that doesn't mean that some areas aren't safer than others. With those different zones in mind, we could qualify some areas as "safe" while others in different scale from unsafe to dangerous, so in an ideal world everyone would walk in the safe areas exclusively and never even step a foot in the potentially dangerous ones. However we do not live in an ideal world, so the problem we are going to address is the difficulty in navigating Bogotá through the safest options, be it as a native who isn't sure about a certain place or a foreigner who never has been in the city before.
 
 # XY empathy maps
-**Gustavo Tabima:**
-![EMAPGA](https://drive.google.com/uc?export=view&id=1qsINY-j4uDTBF-GNKtsiaZw-HqJln0u5)
 
+![EM](https://drive.google.com/uc?export=view&id=1EzYEW-8LFTvJ29LnzEEHX5k0IQUs8VJ2)
 
-**Juan Felipe:**
-![EMAPJFP](https://drive.google.com/uc?export=view&id=1EzYEW-8LFTvJ29LnzEEHX5k0IQUs8VJ2)
+![EM](https://drive.google.com/uc?export=view&id=17X36IVs6ggYKKclQnejCf_gjpW1SmZQP)
 
-**César Moreno:**
-![EMAPJFP](https://drive.google.com/uc?export=view&id=1N4D7DaMPLa8MRzVYLbJlTAUD3ddCRn90)
+![EM](https://drive.google.com/uc?export=view&id=1qsINY-j4uDTBF-GNKtsiaZw-HqJln0u5)
 
-**Juan Martin:**
-![EMAPJMS](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
+![EM](https://drive.google.com/uc?export=view&id=1ehud24xjefITbCr4zwqBIMAvLH6Gm43-)
+
+![EM](https://drive.google.com/uc?export=view&id=1N4D7DaMPLa8MRzVYLbJlTAUD3ddCRn90)
+
+![EM](https://drive.google.com/uc?export=view&id=1xLtpTlqPy3qJ8WXbFM9sQLByx1zFXkHG)
+
+![EM](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
 
 # YX persona
 ![CYGP](https://drive.google.com/uc?export=view&id=193nqz2-3Ioi6KLdvz_j2V0eibMtZGfCp)
