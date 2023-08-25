@@ -10,6 +10,7 @@ Thanks to the process beforehand we landed on an idea for a specific problem to 
 
 In the end we realized that the problem we are going to tackle is finding quality gastronomic offers in safe areas and or safe paths. Now, what does this entail, it means that for a foreigner who wants to have food recommendations nearby will not only be able to access them by different filters but also follow a statistically safer path to reach said restaurant in a safe location. It is an unfortunate reality that in Bogotá foreigners, and even natives, can accidentally step into the wrong street where it is unsafe, even if the next street is in fact safe. So we realized this safety aspect is key for restaurant locating. Likewise, many foreigners have specific dietary restrictions, or simply want to make sure the place they go to has quality ingredients without having to go to a mainstream popular location. That means that finding a location nearby that fits their descriptions and won’t cause food poisoning is a tough challenge sometimes.
 
+At least this was what we though before Friday's class, during which we had a chat with our professor, Mario, in regards to this problem and redefined our problem, solution, and generally just had an impromptu brainstorming session. We organically utilized the "yes, and" methodology to identify our problem and a solution which address it. Therefore, the problem which we will be working on for this class will be "finding the safest possible path between two points through avoiding unsafe areas".
 
 # XY empathy maps
 **Gustavo Tabima:**
