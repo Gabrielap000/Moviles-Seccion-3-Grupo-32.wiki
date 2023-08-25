@@ -263,7 +263,7 @@ Interviewer: Gwen
 
 ![CJM1](https://drive.google.com/uc?export=view&id=1f99JOSEAWYQYNSTBfh4n1t1ooVHBV0nu)
 
-![CJM2](https://drive.google.com/uc?export=view&id=12sHRb6VeQdKK1byKBIbVDSZuU24awcge)
+![CJM2](https://drive.google.com/uc?export=view&id=1WZa73AHtwL1d8Mto_JJ3Nh1CNR-ijzzi)
 
 
 # Brainstorming Process
