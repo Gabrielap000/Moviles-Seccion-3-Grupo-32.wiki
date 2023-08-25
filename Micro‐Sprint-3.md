@@ -31,6 +31,7 @@ In the end we realized that the problem we are going to tackle is finding qualit
 # YX persona
 ![CYGP](https://drive.google.com/uc?export=view&id=1uYhdRXslLrNo1CKNXzJm8QBJ2pzVrTo2)
 
+![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
 
 # Solution Description
 
