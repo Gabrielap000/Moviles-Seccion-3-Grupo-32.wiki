@@ -13,7 +13,7 @@ In the end we realized that the problem we are going to tackle is finding qualit
 
 # XY empathy maps
 **Gustavo Tabima:**
-![EMAPGA](https://drive.google.com/uc?export=view&id=18hmjtTB3cWB3cHYyCSJ5aWJ4lDhLvWgQ)
+![EMAPGA](https://drive.google.com/uc?export=view&id=1qsINY-j4uDTBF-GNKtsiaZw-HqJln0u5)
 
 
 **Juan Felipe:**
