@@ -45,6 +45,25 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 ![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
 
 # Solution Description
+The decision-making process led the team to prioritize the development of a safety navigation app for Bogota. The core concept of this app was to address the challenge of helping people navigate the city securely, with a particular focus on assisting foreigners who might not be familiar with safe routes in the city.
+
+The proposed solution involved several key elements:
+
+**1. Data Collection:** Recognizing the scarcity of street-level safety data, the team planned to gather information from multiple sources. This included using police reports as a foundational dataset. Users of the app would also play a crucial role by reporting unsafe incidents and behaviors they observed during their travels.
+
+**2. Machine Learning Algorithm:** To process and make sense of the collected data, the team intended to implement a machine learning algorithm, similar to navigation apps like Waze. This algorithm would analyze the data over time, learning and adapting to become more accurate in identifying safe and unsafe routes.
+
+**3. User Engagement:** A fundamental aspect of the app was encouraging user engagement. Users would be prompted to contribute by reporting incidents, thus actively participating in improving safety data for the entire community. This crowdsourced approach aimed to benefit both locals and newcomers.
+
+**4. Volume-Based Predictions:** The team acknowledged that some areas in the city might have more data available than others. To address this, they planned to create a model that considered the volume of data before making safety predictions, ensuring a fair and balanced assessment of different neighborhoods.
+
+**5. Ethical Considerations:** The team recognized the ethical dilemmas associated with labeling areas as "unsafe." They were concerned that doing so might inadvertently contribute to a cycle of crime. However, they weighed this concern against the app's potential to genuinely improve safety for city residents and visitors.
+
+**6. Citizen Science Approach:** An innovative aspect emerged as the team brainstormed - transforming the app into a citizen science platform. This approach would allow residents and visitors to input a wide range of data beyond just safety incidents, including observations about cleanliness, local infrastructure, and other relevant aspects. This data would be compiled into a public dashboard, serving as a valuable resource for both individuals and city authorities for decision-making.
+
+**7. Government Collaboration:** The team even considered the possibility of making the app a collaboration with local government and city officials. This collaboration could facilitate data sharing and cooperation in making Bogota a safer place.
+
+Ultimately, the decision to focus exclusively on the safety navigation app was made based on three primary criteria: feasibility, utility, and team interest. The team believed that developing this app was well within their capabilities, would provide substantial value to users, and aligned with their collective enthusiasm for the project. With a clear direction in mind, the team could now proceed with refining their plans and dedicating their efforts to building the safety app, which aimed to provide users with the safest routes based on a combination of police data and user-generated input.
 
 # Corrections from last sprint
 * Further explanation of problems
