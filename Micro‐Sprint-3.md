@@ -39,9 +39,8 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 **Juan Martin:**
 ![EMAPJMS](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
 
-
 # YX persona
-![CYGP](https://drive.google.com/uc?export=view&id=1uYhdRXslLrNo1CKNXzJm8QBJ2pzVrTo2)
+![CYGP](https://drive.google.com/uc?export=view&id=193nqz2-3Ioi6KLdvz_j2V0eibMtZGfCp)
 
 ![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
 
