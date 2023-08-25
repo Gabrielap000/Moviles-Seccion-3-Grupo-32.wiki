@@ -19,6 +19,7 @@ In the end we realized that the problem we are going to tackle is finding qualit
 **Juan Felipe:**
 ![EMAPJFP](https://drive.google.com/uc?export=view&id=15_dKgvg9wN2oZm-Jdrhyz5mALsMjjWp5)
 
+
 **César Moreno:**
 ![EMAPJFP](https://drive.google.com/uc?export=view&id=1xLtpTlqPy3qJ8WXbFM9sQLByx1zFXkHG)
 
