@@ -47,14 +47,14 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 ![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
 
 # Solution Description
-**The problematic:** The safety concern of the unianeds community, particularly for those who are new to the city, when moving from one place to another in Bogota.
+**The problematic:** The safety concern of the uniandes community, particularly for those who are new to the city, when moving from one place to another in Bogota.
 
 We propose map-style mobile app that offers a comprehensive response to the safety worries of the uniandes community in Bogota. The general idea of the solution is based on:
 * **Showing the users a heatmap:** Based on the data obtained (police reports and user reports), there will be zones based on a color code that will show the safety level of going through them.
 * **Calculating the route:** Just taking the safest route based on a percentage would be impossible to navigate through the city, the route might be calculated based on the safest and the fastest routes.
 * **Update Rate:** Tha safe and unsafe routes might change due to criminality changes. Therefore, it is optimal to heatmap data based on a minimum timeline to be as accurate as possible and to ensure the greater safety of the user.
 
-We believe that this solution will provide users with the essential information required to make informed decisions when selecting a safe route. Drawing inspiration from Tamara Munzer's insights in her book "Visualization Analysis and Design," we take scientifically proven visual elements such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience.
+Our aproach will provide users with the essential information required to make informed decisions when selecting a safe route. Inspired by the ideas of Tamara Munzer in her book "Visual Analysis and Design" we take scientifically proven visual elements such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience for the user and its safety.
 
 
 
