@@ -52,15 +52,21 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 ![Gaby](https://drive.google.com/uc?export=view&id=1Qny6IH8Iy03aPmPw_x5V9U0qzE1r5_Tj)
 
 # Solution Description
+
 We propose map-style mobile app that offers a comprehensive response to the safety worries of the uniandes community in Bogota. The general idea of the solution is based on:
 * **Showing the users a heatmap:** Based on the data obtained, there will be zones based on a color code that will show the safety level of going through them.
+> The idea of this is that users can easily visualize safety levels in different streets. The color coded map would make it easier for users to quickly identify streets where there has been a lot of crime, to be able to avoid them, or take the necessary safety precautions. 
 * **Calculating the route:** Just taking the safest route based on a percentage would be impossible to navigate through the city, the route might be calculated based on the safest and the fastest routes.
+> The idea of this is for the algorithm to always be learning. Therefore, it should be able to reroute if a lot of crime happens on a street that the user was going to take, and change it for a safer route. 
+
 * **Update Rate:** Tha safe and unsafe routes might change due to criminality changes. Therefore, it is optimal to heatmap data based on a minimum timeline to be as accurate as possible and to ensure the greater safety of the user.
+> Both government sources and user input should be updated regularly. In regards to government sources, this should be done by the developing team in order to ensure the veracity and quality of the sources periodically (based on when these reports come out). On the other hand, the app should encourage users to participate in inputing data, so that the app is better for everyone. 
 
-* **Data**:
+Our aproach will provide users with the essential information required to make informed decisions when selecting a safe route. Inspired by the ideas of Tamara Munzer in her book "Visual Analysis and Design" we take scientifically proven visual elements that people better identify such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience for the user and its safety. The idea is to make the end product as intuitive and user-friendly as possible. 
 
-Our aproach will provide users with the essential information required to make informed decisions when selecting a safe route. Inspired by the ideas of Tamara Munzer in her book "Visual Analysis and Design" we take scientifically proven visual elements that people better identify such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience for the user and its safety.
+In regards to data, we thought of initially populating the map with data taken from government sources, such as police reports and statistics on crime rate. Nonetheless, we understand the limitations of this since this data is usually by zones, instead of streets. Therefore, the idea is that the next step is for the users to be able to input data in the app so that it can get data in real-time regarding crime. Therefore the two sources of data would be: user input and pre-made crime statistics of Bogota. 
 
+Taking into account that safety can bee a sensitive topic, we are aware that we need to prioritize the privacy and security of user data, ensuring that all user-generated data is anonymous and protected, while the government and police generated data is cited and verified to come from official sources
 
 
 # Corrections from last sprint
