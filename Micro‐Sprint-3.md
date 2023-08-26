@@ -53,9 +53,11 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 
 # Solution Description
 We propose map-style mobile app that offers a comprehensive response to the safety worries of the uniandes community in Bogota. The general idea of the solution is based on:
-* **Showing the users a heatmap:** Based on the data obtained (police reports and user reports), there will be zones based on a color code that will show the safety level of going through them.
+* **Showing the users a heatmap:** Based on the data obtained, there will be zones based on a color code that will show the safety level of going through them.
 * **Calculating the route:** Just taking the safest route based on a percentage would be impossible to navigate through the city, the route might be calculated based on the safest and the fastest routes.
 * **Update Rate:** Tha safe and unsafe routes might change due to criminality changes. Therefore, it is optimal to heatmap data based on a minimum timeline to be as accurate as possible and to ensure the greater safety of the user.
+
+* **Data**:
 
 Our aproach will provide users with the essential information required to make informed decisions when selecting a safe route. Inspired by the ideas of Tamara Munzer in her book "Visual Analysis and Design" we take scientifically proven visual elements that people better identify such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience for the user and its safety.
 
