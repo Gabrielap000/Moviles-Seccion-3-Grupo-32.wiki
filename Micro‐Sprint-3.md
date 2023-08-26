@@ -54,7 +54,7 @@ We propose map-style mobile app that offers a comprehensive response to the safe
 * **Calculating the route:** Just taking the safest route based on a percentage would be impossible to navigate through the city, the route might be calculated based on the safest and the fastest routes.
 * **Update Rate:** Tha safe and unsafe routes might change due to criminality changes. Therefore, it is optimal to heatmap data based on a minimum timeline to be as accurate as possible and to ensure the greater safety of the user.
 
-Our aproach will provide users with the essential information required to make informed decisions when selecting a safe route. Inspired by the ideas of Tamara Munzer in her book "Visual Analysis and Design" we take scientifically proven visual elements such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience for the user and its safety.
+Our aproach will provide users with the essential information required to make informed decisions when selecting a safe route. Inspired by the ideas of Tamara Munzer in her book "Visual Analysis and Design" we take scientifically proven visual elements that people better identify such as spatial regions and color hues. Additionally, we will use algorithmic solutions to ensure the best possible experience for the user and its safety.
 
 
 
