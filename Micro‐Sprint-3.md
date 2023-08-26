@@ -23,7 +23,7 @@ In the end we realized that the problem we are going to tackle is finding qualit
 
 At least this was what we though before Friday's class, during which we had a chat with our professor, Mario, in regards to this problem and redefined our problem, solution, and generally just had an impromptu brainstorming session. We organically utilized the "yes, and" methodology to identify our problem and a solution which address it. This whole process is available in the previous section of this report, in which we defined our problem, our ideal solution and also our app solution, since at the end of the day that will be the solution we are doing.
 
-First of all lets acknowledge the reality that Bogotá as a whole is not a safe city, but that doesn't mean that some areas aren't safer than others. With those different zones in mind, we could qualify some areas as "safe" while others in different scale from unsafe to dangerous, so in an ideal world everyone would walk in the safe areas exclusively and never even step a foot in the potentially dangerous ones. However we do not live in an ideal world, so the problem we are going to address is the difficulty in navigating Bogotá through the safest options, be it as a native who isn't sure about a certain place or a foreigner who never has been in the city before.
+First of all lets acknowledge the reality that Bogotá as a whole is not a safe city, but that doesn't mean that some areas aren't safer than others. With those different zones in mind, we could qualify some areas as "safe" while others in different scale from unsafe to dangerous, so in an ideal world everyone would walk in the safe areas exclusively and never even step a foot in the potentially dangerous ones. However we do not live in an ideal world, so the problem we are going to address is the difficulty in navigating Bogotá through the safest options, be it as a native who isn't sure about a certain place or a foreigner who never has been in the city before. In other words, and focusing on the Uniandes community as the class asked of us we can define the problem as, the safety concern of the uniandes community, particularly for those who are new to the city, when moving from one place to another in Bogota.
 
 # XY empathy maps
 
@@ -50,8 +50,6 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 ![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
 
 # Solution Description
-**The problematic:** The safety concern of the uniandes community, particularly for those who are new to the city, when moving from one place to another in Bogota.
-
 We propose map-style mobile app that offers a comprehensive response to the safety worries of the uniandes community in Bogota. The general idea of the solution is based on:
 * **Showing the users a heatmap:** Based on the data obtained (police reports and user reports), there will be zones based on a color code that will show the safety level of going through them.
 * **Calculating the route:** Just taking the safest route based on a percentage would be impossible to navigate through the city, the route might be calculated based on the safest and the fastest routes.
