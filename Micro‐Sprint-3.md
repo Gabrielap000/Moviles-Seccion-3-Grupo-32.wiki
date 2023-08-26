@@ -49,6 +49,8 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 
 ![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
 
+![Gaby](https://drive.google.com/uc?export=view&id=1Qny6IH8Iy03aPmPw_x5V9U0qzE1r5_Tj)
+
 # Solution Description
 We propose map-style mobile app that offers a comprehensive response to the safety worries of the uniandes community in Bogota. The general idea of the solution is based on:
 * **Showing the users a heatmap:** Based on the data obtained (police reports and user reports), there will be zones based on a color code that will show the safety level of going through them.
