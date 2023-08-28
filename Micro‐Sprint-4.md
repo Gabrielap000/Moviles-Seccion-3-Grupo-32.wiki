@@ -26,8 +26,6 @@ Analytics Persona
 
 ## Type 5
 
-## Type 6
-
 # VD Map
 
 
