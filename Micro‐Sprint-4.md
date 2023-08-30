@@ -49,5 +49,5 @@ Analytics Persona
 
 
 # Corrections from last sprint
-* Test 1
-* Test 2
+* Added Pictures to Empathy Maps
+* New Persona
