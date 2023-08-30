@@ -1,7 +1,11 @@
 # Description of the problems and the proposed solution
 ## Problems
 
+It is difficult to navigate Bogotá safely when walking or going to new places, wether as a native or a foreigner in the city, it is always a challenge to face, and a risk that is being taken if you don’t already know.
+
 ## Solutions
+
+Our solution is a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. Achieving this by, showing heat maps of safety to he accuracy of streets, recommending routes through the aforementioned safe areas and constantly updating these zones according to police reports and user feedback.
 
 # New Persona
 
