@@ -14,6 +14,11 @@ Analytics Persona
 
 # 12 Problems-Alternative-Solutions (PAS)
 
+| Problem  | Alternative | Solution |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
 
 # Context Canvas
 
