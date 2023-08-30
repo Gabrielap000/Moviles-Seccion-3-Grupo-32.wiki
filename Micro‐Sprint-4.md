@@ -51,7 +51,3 @@ Analytics Persona
 # Corrections from last sprint
 * Test 1
 * Test 2
-
-# Important Links
-* [Google Drive](https://drive.google.com/drive/folders/1nvf9LlzbBYxhkCi-hCGsDv__-gDtoVnN?usp=sharing)
-
