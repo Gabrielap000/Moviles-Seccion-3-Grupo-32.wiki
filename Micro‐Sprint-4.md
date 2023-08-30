@@ -16,8 +16,8 @@ Analytics Persona
 
 | Problem  | Alternative | Solution |
 | ------------- | ------------- | ------------- |
-| I'm not sure how to walk home from where I am without accidentally going into unsafe places  | Order an Uber -- Ask a friend the path -- Ask people around as I walk | An app that recommends a the statistically safest path from point A to point B  |
-| Content Cell  | Content Cell  | Content Cell  |
+| I'm not sure how to walk home from where I am without accidentally going into unsafe places  | Order an Uber OR Ask a friend the path OR Ask people around as I walk | An app that recommends a the statistically safest path from point A to point B  |
+| I don’t know how to get from my house to a friends house walking  || Order an Uber OR Ask a friend the path OR Ask people around as I walk | An app which shows a walkable path from point A to point B and includes landmarks or references to keep in mind  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
