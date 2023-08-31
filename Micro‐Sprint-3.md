@@ -41,6 +41,8 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 
 ![EM](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
 
+![EM](https://drive.google.com/drive/folders/1zWwpQ86U2hy3mkdGemJOuRCpVV-dBZ5R?hl=fr)
+
 ![Lucas](https://drive.google.com/uc?export=view&id=1W9girm4Dy08kefo6Iuir2uUb1rTbfOwM)
 
 
