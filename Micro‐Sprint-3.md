@@ -29,7 +29,7 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 
 ![EM](https://drive.google.com/uc?export=view&id=1EzYEW-8LFTvJ29LnzEEHX5k0IQUs8VJ2)
 
-![EM](https://drive.google.com/uc?export=view&id=17X36IVs6ggYKKclQnejCf_gjpW1SmZQP)
+![EM](https://drive.google.com/uc?export=view&id=1ng6JtAb5EyyxPghheEya57U4h7g_A0RQ)
 
 ![EM](https://drive.google.com/uc?export=view&id=1qsINY-j4uDTBF-GNKtsiaZw-HqJln0u5)
 
@@ -40,8 +40,6 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 ![EM](https://drive.google.com/uc?export=view&id=1xLtpTlqPy3qJ8WXbFM9sQLByx1zFXkHG)
 
 ![EM](https://drive.google.com/uc?export=view&id=1sMrWUNi7_mUG820k17It9psat82xDQGH)
-
-![EM](https://drive.google.com/drive/folders/1zWwpQ86U2hy3mkdGemJOuRCpVV-dBZ5R?hl=fr)
 
 ![Lucas](https://drive.google.com/uc?export=view&id=1W9girm4Dy08kefo6Iuir2uUb1rTbfOwM)
 
