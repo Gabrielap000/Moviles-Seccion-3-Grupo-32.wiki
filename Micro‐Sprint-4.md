@@ -18,8 +18,8 @@ Analytics Persona
 | ------------- | ------------- | ------------- |
 | I'm not sure how to walk home from where I am without accidentally going into unsafe places  | Order an Uber OR Ask a friend the path OR Ask people around as I walk | An app that recommends a the statistically safest path from point A to point B  |
 | I don’t know how to get from my house to a friends house walking  | Order an Uber OR Ask a friend the path OR Ask people around as I walk | An app which shows a walkable path from point A to point B and includes landmarks or references to keep in mind  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| I’m looking at the public transport services, but I’ve heard that some of the stations are dangerous, and I don’t know which route should I choose.  | Check in the newspapers if any stations along the route have had recent incidents OR Ask family and friends if they know anything about the stations along the route.| An app that recommends the safest bus route and stations for getting off the bus.  |
+| I’m starting to use my bike as my primary mode of transport, however, I don't know where the bike lanes are, and I’ve heard in some areas there are thieves focused on cyclists.  | Search for the latest governmental reports on the constructed bike lanes OR Look for a group of cyclists to ask them about their experiences using the bike as their primary mode of transport. | An app that gathers information about the existing bike lanes, and how safe are the zones where you are going to transit. |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
