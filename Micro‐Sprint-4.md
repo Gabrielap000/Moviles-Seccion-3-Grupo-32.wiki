@@ -63,7 +63,7 @@ Analytics Persona
 
 * How many days have passed since the last reported crime happened on that street? 
 
-## Type 3
+## Type 3 (Features analysis)
 
 * Which core functionality is being used in average less than 10 times in a week by the users?
 
