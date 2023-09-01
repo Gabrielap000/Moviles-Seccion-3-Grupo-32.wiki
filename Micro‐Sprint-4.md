@@ -37,6 +37,7 @@ Analytics Persona
 
 # Context Canvas
 
+![Context Canvas](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Context%20Canvas.png)
 
 # Business questions
 
