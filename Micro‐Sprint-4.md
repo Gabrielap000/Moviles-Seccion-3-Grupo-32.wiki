@@ -37,16 +37,16 @@ Analytics Persona
 
 ## Type 1 (Apps telemetry)
 
-Is the average time of loading the app greater than our goal?
+* Is the average time of loading the app greater than our goal?
 
-What is the most common cause of app crashes?
+* What is the most common cause of app crashes?
 
 
 ## Type 2 (Direct User Experience Improvement)
 
-How many days, on average, pass between user-reported safety concerns on specific routes?
+* How many days, on average, pass between user-reported safety concerns on specific routes?
 
-Can we provide real-time safety alerts to users based on their current location and reported incidents?
+* Can we provide real-time safety alerts to users based on their current location and reported incidents?
 
 
 ## Type 3
@@ -55,11 +55,11 @@ Can we provide real-time safety alerts to users based on their current location 
 
 ## Type 4 (Benefits from data)
 
-How can we monetize the data we collect on popular cycling routes and safety hotspots?
+* How can we monetize the data we collect on popular cycling routes and safety hotspots?
 
 ## Type 5 (Mixed Business Questions)
 
-Are there any emerging safety trends or concerns in Bogota that our app can address?
+* Are there any emerging safety trends or concerns in Bogota that our app can address?
 
 # VD Map
 
