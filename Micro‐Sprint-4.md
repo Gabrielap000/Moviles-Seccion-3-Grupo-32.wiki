@@ -56,15 +56,19 @@ Analytics Persona
 * In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified? 
 > Resource used to understand the classification of crimes: https://open.lib.umn.edu/criminallaw/chapter/1-4-classification-of-crimes/#:~:text=Crimes%20are%20generally%20graded%20into,element%20affects%20a%20crime's%20grading.
 
-* 
+* Which is the street that has the highest rate of crime classified as felonies? 
 
-*
-
-*
-
+* How many days have passed since the last reported crime happened on that street? 
 
 ## Type 3
 
+* Which core functionality is being used in average less than 10 times in a week by the users?
+
+* Which is the least used core functionality? How many times is it being used? 
+
+* How many users use the functionalities for other devices enabled by the app (watch, headphones, etc)? What is the percentage of these users, taking into account the total of active users? 
+
+* Are users requesting any specific features that we haven't implemented?
 
 
 ## Type 4 (Benefits from data)
