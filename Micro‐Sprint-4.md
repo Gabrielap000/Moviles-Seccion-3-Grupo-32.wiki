@@ -39,16 +39,28 @@ Analytics Persona
 
 ## Type 1 (Apps telemetry)
 
-* Is the average time of loading the app greater than our goal?
+* What is the frequency of user-reported bugs? 
 
 * What is the most common cause of app crashes?
 
+* Is the average time of loading the app greater than our goal?
+
+* What is the average response time to user interactions within the app? 
 
 ## Type 2 (Direct User Experience Improvement)
 
 * How many days, on average, pass between user-reported safety concerns on specific routes?
 
-* Can we provide real-time safety alerts to users based on their current location and reported incidents?
+* How many crimes have been committed on that street, that have been reported, in the last week? 
+
+* In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified? 
+> Resource used to understand the classification of crimes: https://open.lib.umn.edu/criminallaw/chapter/1-4-classification-of-crimes/#:~:text=Crimes%20are%20generally%20graded%20into,element%20affects%20a%20crime's%20grading.
+
+* 
+
+*
+
+*
 
 
 ## Type 3
