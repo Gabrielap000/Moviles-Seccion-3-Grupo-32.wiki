@@ -3,11 +3,14 @@
 
 It is difficult to navigate Bogotá safely when walking or going to new places, whether as a native or a foreigner in the city, it is always a challenge to face, and a risk that is being taken if you don’t already know.
 
-> Wether as a native or foreigner, resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the route that takes the shortest time (such as Waze or Google Maps), but there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if it will get you there in the shortest amount of time, be it by foot, car, bus, taxi or 'transmilenio'. This poses a risk, specifically a safety risk, since people can end up going through an unsafe place, where a crime is more likely to be committed, due to lack of awareness.    
+Wether as a native or foreigner, resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the route that takes the shortest time (such as Waze or Google Maps), but there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if it will get you there in the shortest amount of time, be it by foot, car, bus, taxi or 'transmilenio'. This poses a risk, specifically a safety risk, since people can end up going through an unsafe place, where a crime is more likely to be committed, due to lack of awareness.    
 
 ## Solutions
 
 Our solution is a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. Achieving this by, showing heat maps of safety to the accuracy of streets, recommending routes through the aforementioned safe areas and constantly updating these zones according to police reports and user feedback.
+
+To be able to relieve the pain point posed in the problem previously explained, our solution consists on creating a map-centric mobile app
+
 
 # New Persona
 
@@ -73,11 +76,21 @@ Analytics Persona
 
 ## Type 4 (Benefits from data)
 
-* How can we monetize the data we collect on popular cycling routes and safety hotspots?
+* What are the most popular cycling routes? 
+
+* What are the peak hours when users of the app say they are going to get an uber or a cab? 
+
+* After what distance, do most users of the app prefer to use public transportation instead of walking?  
+
+* What are the biggest trends in tourism movement that can be seen through the app? 
 
 ## Type 5 (Mixed Business Questions)
 
 * Are there any emerging safety trends or concerns in Bogota that our app can address?
+
+* In which neighborhoods is most of the crime happening? 
+> This can either be used as a type 2 or type 4 question. Type 2, when it is to be given to the user as an output to avoid that neighborhood on their route, but type four, if we plan to sell the data to urban planners and policymakers to improve city safety. 
+
 
 # VD Map
 
