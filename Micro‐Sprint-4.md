@@ -16,6 +16,7 @@ To be able to relieve the pain point posed in the problem previously explained, 
 
 Analytics Persona
 
+![Analythic Persona](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Analythic%20Persona.jpg)
 
 # 12 Problems-Alternative-Solutions (PAS)
 
