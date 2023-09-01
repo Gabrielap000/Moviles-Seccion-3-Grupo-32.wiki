@@ -20,8 +20,8 @@ Analytics Persona
 | I don’t know how to get from my house to a friends house walking  | Order an Uber OR Ask a friend the path OR Ask people around as I walk | An app which shows a walkable path from point A to point B and includes landmarks or references to keep in mind  |
 | I’m looking at the public transport services, but I’ve heard that some of the stations are dangerous, and I don’t know which route should I choose.  | Check in the newspapers if any stations along the route have had recent incidents OR Ask family and friends if they know anything about the stations along the route.| An app that recommends the safest bus route and stations for getting off the bus.  |
 | I’m starting to use my bike as my primary mode of transport, however, I don't know where the bike lanes are, and I’ve heard in some areas there are thieves focused on cyclists.  | Search for the latest governmental reports on the constructed bike lanes OR Look for a group of cyclists to ask them about their experiences using the bike as their primary mode of transport. | An app that gathers information about the existing bike lanes, and how safe are the zones where you are going to transit. |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| I’ve heard that there were some streets where it was unsafe to walk at a certain time of the day, but now I am not sure if those are still unsafe.  | Ask the police about those streets OR Ask some friends if they have been through those places in the last days | An app that updates the danger presented on a street or zone in the last days or months.  |
+| I got robbed yesterday when walking to a friend's house and I want to avoid that to happen to someone else  | Tell my friends to avoid walking that street OR Tell the police where I got robbed OR Post on social media that it is possible to get robbed in that street.  | Give feedback to an app that people use for transportation that tells them to avoid walking through there.   |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
