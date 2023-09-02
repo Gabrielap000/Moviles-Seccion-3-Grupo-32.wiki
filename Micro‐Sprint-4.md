@@ -85,17 +85,30 @@ These questions have the objective of helping "the business decide about the imp
 
 ## Type 4 (Benefits from data)
 
+Type 4 questions "help the business to understand how they can make profit or take advantage from its data with third party companies (Mobile app development) ."
+
 * What are the most popular cycling routes? 
+> This might help companies such as Itau (the have bicycles all over the city) to know more strategical streets to place them in, or know if they should expand to streets more up north or south than they currently do. 
 
 * What are the peak hours when users of the app say they are going to get an uber or a cab? 
+> This question would interest companies like uber, cabify or didi, so that they could make better strategical plans on how many cars they should have circling at what times. 
 
 * After what distance, do most users of the app prefer to use public transportation instead of walking?  
+> The data can help many public transportation companies. It can help bus companies optimize bus stop locations, so that users can transition easier from bus riding and walking. It can also help cab companies know this, to better sort out there rides. 
 
 * What are the biggest trends in tourism movement that can be seen through the app? 
+> Tourism companies can be interested to know this information to better plan there routes and plans. 
 
 ## Type 5 (Mixed Business Questions)
+Type 5 questions are those that are "meant to answer more than one topic from the other four types (Mobile app development)."
 
 * Are there any emerging safety trends or concerns in Bogota that our app can address?
+
+* Is there a correlation between the age of a user's device and app performance (e.g., crashes or slow loading times)?
+> This question can combine elements from app telemetry, and direct user experience improvement. 
+
+* Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
+> This question can combine elements from app telemetry, and direct user experience improvement. 
 
 * In which neighborhoods is most of the crime happening? 
 > This can either be used as a type 2 or type 4 question. Type 2, when it is to be given to the user as an output to avoid that neighborhood on their route, but type four, if we plan to sell the data to urban planners and policymakers to improve city safety. 
