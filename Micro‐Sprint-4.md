@@ -43,14 +43,17 @@ Analytics Persona
 # Business questions
 
 ## Type 1 (Apps telemetry)
+The following questions are regarding app telemetry, since they all "help to monitor the resources of the app and how well it is performing (Mobile app development)." With these questions, the frequency of the bugs reported, the average loading time, the average response time, the most common app crash cause, and the average time usage, will be answered, and with these answers, we can understand the resources the app uses and see how well it is performing.  
 
-* What is the frequency of user-reported bugs? 
+* What is the frequency of user-reported bugs in a day? 
 
-* What is the most common cause of app crashes?
+* What is the most common cause of app crashes at peak hours?
 
-* Is the average time of loading the app greater than our goal?
+* What the average time of loading of the app during peak hours?
 
 * What is the average response time to user interactions within the app? 
+
+* What is the average app usage time?
 
 ## Type 2 (Direct User Experience Improvement)
 
