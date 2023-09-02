@@ -30,8 +30,6 @@ Analytics Persona
 | I'm a tourist in Bogotá, and I'm worried about accidentally wandering into unsafe areas while exploring the city. | Rely on travel guides OR Hire a local guide OR Stick to well-known tourist spots  | An app that tells you the most popular tourist attractions and the safest route to get to those places.  |
 | I walk my dog every night, but I'm unsure of the safest route to take when walking him. Since its late I usually get scared that somebody will take my dog.  | Changing walking routes frequently OR Bringing my boyfriend OR Carrying self-defense items OR Bringing a friend | An app that offers safe walking routes in my neighborhood, and the times where it is safer to walk. |
 | I'm a security guard finishing my night shifts at 2 am. However, the city at those hours is desolate and I don't know which areas are not safe to transit. | Ask my coworkers about their night experiences, and how they decide a route to choose OR Try to find other security guards that leave nearby buildings at similar hours, to go back home with company.  | An App that offers a heatmap, that lets the user see the safest routes to go back home at evey moment of the night.  |
-| Content Cell  | Content Cell  | Content Cell  |
-
 
 
 # Context Canvas
