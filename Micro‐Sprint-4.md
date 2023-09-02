@@ -57,6 +57,8 @@ The following questions are regarding app telemetry, since they all "help to mon
 
 ## Type 2 (Direct User Experience Improvement)
 
+Type two questions are "focused on improving the user experience in the daily usage/interaction (Mobile app development)." They are like the output for the user. Since out app is regarding safety, all the questions are safety related, and linked to outputs that the user would be interested in knowing. We think that the user would be interested in knowing the frequency that users report safety concerns on a route, the type of crimes that are usually committed on that street (its different if somebody was robbed or stabbed), the crimes that have happened in the last week, which streets in Bogota has the highest crime rates regarding crimes classified as felonies, and knowing the the last reported crime happened on a street they want to go to. All these data should be seen by the user, to make better informed decisions and have more tools to better navigate Bogota. 
+
 * How many days, on average, pass between user-reported safety concerns on specific routes?
 
 * How many crimes have been committed on that street, that have been reported, in the last week? 
@@ -64,11 +66,13 @@ The following questions are regarding app telemetry, since they all "help to mon
 * In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified? 
 > Resource used to understand the classification of crimes: https://open.lib.umn.edu/criminallaw/chapter/1-4-classification-of-crimes/#:~:text=Crimes%20are%20generally%20graded%20into,element%20affects%20a%20crime's%20grading.
 
-* Which is the street that has the highest rate of crime classified as felonies? 
+* Which streets have the highest rate of crime classified as felonies? 
 
 * How many days have passed since the last reported crime happened on that street? 
 
 ## Type 3 (Features analysis)
+
+These questions have the objective of helping "the business decide about the implementation of a new feature or removal/update of an existing one (Mobile app development)." These questions are for the business, so the answer tends to be for internal use, which the development team with use to make informed decisions on app features. All of the following questions would help the development team make an informed decision regarding app features and functionalities. 
 
 * Which core functionality is being used in average less than 10 times in a week by the users?
 
