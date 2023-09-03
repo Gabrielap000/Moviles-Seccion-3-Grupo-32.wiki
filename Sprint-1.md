@@ -1,7 +1,12 @@
 # Generalities
 ## Selected Problem
 
+Wether as a native or foreigner, resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the shortest route time wise (such as Waze or Google Maps), but there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if it will get you there in the shortest amount of time, be it by foot, car, bus, taxi or public transportation. This poses a risk, specifically a safety risk, since people can end up going through an unsafe place, where a crime is more likely to be committed, due to lack of awareness.
+
+
 ## Proposed Solution
+
+To be able to relieve the pain point posed in the problem previously explained, our solution consists on creating a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. This is done by providing 2 main key features; showing safety heat maps of Bogota (based on government data and user data) and recommending routes for users to get to there destination through the safe areas (which are seen in the displayed heat map). The app will have constantly updated information, by both of the previously mentioned sources, so that the information displayed is always up to date.
 
 ## Revenue Model 
 
