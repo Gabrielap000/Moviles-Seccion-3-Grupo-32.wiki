@@ -19,8 +19,27 @@ This approach ensures that our app remains user-friendly and safe for individual
 
 ### Cost Model 
 
-When creating the cost value we thought of 3 basic components: the work force, the platform cost of where the would be launched, and the cost of the infrastructure
+When creating the cost value we thought of 3 basic components: the work force, the platform cost of where the would be launched, and the cost of the infrastructure. 
 
+Work force: 
+> Business Analyst Jr	
+> Data Engineer Jr. 	
+> Programador Jr	
+> Programador Jr	
+> Data Scientist Jr. 	
+> (QA Engineer) Tester Jr.	
+> Desarrollador de Software	
+> UI/UX Designer	
+> Desarrollador de Software Senior / Project Manager	
+
+Platforms: 	
+> App Store	
+> Google Store	
+
+Infrastructure: 
+> Azure SQL Data Base 	
+> Azure App Services	
+> Azure Virtual Machines	
   
 
 ## Value Proposal
