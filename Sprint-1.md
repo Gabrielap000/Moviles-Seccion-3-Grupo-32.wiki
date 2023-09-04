@@ -10,7 +10,12 @@ To be able to relieve the pain point posed in the problem previously explained, 
 
 ## Revenue Model 
 
-The revenue model of our app could consist on being an ad-per-revenue, specifically pay-per-view (PPV). Different companies of various industries (retail, food, hospitality, etc ) can pay to advertise there 
+The revenue model for our app will primarily rely on an advertising approach which is called pay-per-view (PPV). This model consists on advertisers paying for each time their ad is displayed to a user. Since the app is made to be used by users of all ages, clear advertising guidelines will be established to ensure that only suitable and appropriate content is shown. To ensure this, content that is intended for adults (18+) and  any advertisements related to illegal substances will be prohibited. 
+
+The objective of this revenue model is to allow companies from various industries, including retail, food, hospitality, and more, to advertise on the platform. The cost-per-view (CPV) for advertisers will be determined based on factors such as ad placement, targeting options, and the visibility of the ad within the app. Additionally,  the idea is that users will get advertisements of companies that are in there route, and shown as toasts ads at the top of the phone.  
+
+This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app.
+
 
 ## Value Proposal
 
