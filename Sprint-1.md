@@ -3,7 +3,6 @@
 
 Whether you are a native or foreigner, a resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the shortest route time (where the user can choose if its shortest the shortest route in terms of travel time or distance), such as Waze or Google Maps. Nonetheless, there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if they promise the shortest travel time, whether it is by foot, car, bus, taxi or public transportation. This poses a risk, specifically a safety risk, since individuals can end up going through an unsafe area, where the overall likelihood of a crime being committed is higher, all due to a lack of awareness.
 
-
 ## Proposed Solution
 
 To be able to relieve the pain point posed in the problem previously explained, our solution consists on creating a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. This is achieved by providing two main key features; displaying safety heat maps of Bogota (based on government data and user data) and recommending routes for users to reach there destination through the safe areas highlighted in the display heat map. Since we are aware that insecurity in a city is ever-changing, the app will have constantly updated information, by both of the previously mentioned sources, so that the information displayed is always up to date.
@@ -16,11 +15,13 @@ The revenue model for our app will primarily rely on an advertising approach whi
 
 The objective of this revenue model is to allow companies from various industries, including retail, food, hospitality, and more, to advertise on the platform. The cost-per-view (CPV) for advertisers will be determined based on factors such as ad placement, targeting options, and the visibility of the ad within the app. 
 
-This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
+This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in there route, and shown as toasts ads at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
 
 ### Cost Model 
 
-modelo de costos. costo desarrollo del app
+When creating the cost value we thought of 3 basic components: the work force, the platform cost of where the would be launched, and the cost of the infrastructure
+
+  
 
 ## Value Proposal
 
