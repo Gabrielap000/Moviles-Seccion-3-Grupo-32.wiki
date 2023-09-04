@@ -155,4 +155,17 @@ Type 5 questions are those that are "meant to answer more than one topic from th
 At least 12
 
 # Quality Scenarios
-At least 12
+
+| **Scenario Name**          | Lack of Location in the GPS                                                                                                                            |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes**     | Performance, resilience                                                                                                                                |
+| **App status and context** | The user opens the app and checks if he's in a hot zone (looking at the map)                                                                           |
+| **Changes in the context** | The GPS in the phone is disable or the user disabled the GPS in the app permissions                                                                    |
+| **System reaction**        | the app notifies the user about his GPS to be disable, recommends adding the app to the permissions of location and proposes retry to locate the user |
+
+| **Scenario Name**          | Lack of information in a new zone                                                                                                  |
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes**     | information, resilience                                                                                                            |
+| **App status and context** | The user is moving with the map enabled                                                                                            |
+| **Changes in the context** | The user enters in a zone without enough security data to display safety levels                                                    |
+| **System reaction**        | the app notifies the user about that situation saying that the app is currently unable to tell if he's in a dangerous zone or not. |
