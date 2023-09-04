@@ -46,6 +46,20 @@ To be able to relieve the pain point posed in the problem previously explained, 
 
 # Empathy Maps
 
+![EM_Lucas](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/EmpathyMapLucas.png)
+
+![EM_Lucas_Gaby](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/Lucas%20Empathy%20Map.png)
+
+![EM_New](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/NEW%20EMAP%20Gatabima.jpg)
+
+![EM_Niels](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/Niels%20-%20EM.png)
+
+![EM_Salvador](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/Salva_s%20empathy%20map.png)
+
+![EM_Worker](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/Worker%20-EM.png)
+
+![EM_Hanna](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Empathy%20Maps/em-hanna.png)
+
 # Business Questions
 ## Type 1 (Apps telemetry)
 The following questions are regarding app telemetry, since they all "help to monitor the resources of the app and how well it is performing (Mobile app development)." With these questions, the frequency of the bugs reported, the average loading time, the average response time, the most common app crash cause, and the average time usage, will be answered, and with these answers, we can understand the resources the app uses and see how well it is performing.  
@@ -120,6 +134,8 @@ Type 5 questions are those that are "meant to answer more than one topic from th
 
 
 # VD Map
+
+![VD_Map](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/VD.png)
 
 # Functional Scenarios
 At least 12
