@@ -6,7 +6,7 @@ Whether you are a native or foreigner, a resident or visitor, navigating through
 
 ## Proposed Solution
 
-To be able to relieve the pain point posed in the problem previously explained, our solution consists on creating a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. This is done by providing 2 main key features; showing safety heat maps of Bogota (based on government data and user data) and recommending routes for users to get to there destination through the safe areas (which are seen in the displayed heat map). The app will have constantly updated information, by both of the previously mentioned sources, so that the information displayed is always up to date.
+To be able to relieve the pain point posed in the problem previously explained, our solution consists on creating a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. This is achieved by providing two main key features; displaying safety heat maps of Bogota (based on government data and user data) and recommending routes for users to reach there destination through the safe areas highlighted in the display heat map. Since we are aware that insecurity in a city is ever-changing, the app will have constantly updated information, by both of the previously mentioned sources, so that the information displayed is always up to date.
 
 ## Revenue Model 
 
