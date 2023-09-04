@@ -11,11 +11,15 @@ To be able to relieve the pain point posed in the problem previously explained, 
 
 ### Revenue Model
 
-The revenue model for our app will primarily rely on an advertising approach which is called pay-per-view (PPV). This model consists on advertisers paying for each time their ad is displayed to a user. Since the app is made to be used by users of all ages, clear advertising guidelines will be established to ensure that only suitable and appropriate content is shown. To ensure this, content that is intended for adults (18+) and  any advertisements related to illegal substances will be prohibited. 
+The revenue model for our app will primarily rely on two different activities: 
+
+The first is an advertising approach which is called pay-per-view (PPV). This model consists on advertisers paying for each time their ad is displayed to a user. Since the app is made to be used by users of all ages, clear advertising guidelines will be established to ensure that only suitable and appropriate content is shown. To ensure this, content that is intended for adults (18+) and  any advertisements related to illegal substances will be prohibited. 
 
 The objective of this revenue model is to allow companies from various industries, including retail, food, hospitality, and more, to advertise on the platform. The cost-per-view (CPV) for advertisers will be determined based on factors such as ad placement, targeting options, and the visibility of the ad within the app. 
 
 This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
+
+The second approach will consist on data monetization. Based on the type 4 business questions that we have established (and those that we think about along the way), the idea is that we are able to sell the users data that don't violate the privacy agreements to interest4ed third party countries. 
 
 ### Cost Model 
 
@@ -44,7 +48,7 @@ Infrastructure:
 
 ## Value Proposal
 
-According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives." Taking this into account, our
+According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives." Taking this into account the problem and solution, out value proposition would be the following: 
 
 # PAS Structure
 
