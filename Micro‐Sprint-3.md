@@ -47,11 +47,11 @@ First of all lets acknowledge the reality that Bogotá as a whole is not a safe 
 
 
 # YX persona
-![CYGP](https://drive.google.com/uc?export=view&id=193nqz2-3Ioi6KLdvz_j2V0eibMtZGfCp)
+![CYGP](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Personas/New%20persona%20Gustavo%20Cesar.jpg)
 
-![GWENP](https://drive.google.com/uc?export=view&id=1wgtO_Hfg6ffbVAC22betcxktGa8shUwY)
+![GWENP](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Personas/vegetarian%20persona.png)
 
-![Gaby](https://drive.google.com/uc?export=view&id=1Qny6IH8Iy03aPmPw_x5V9U0qzE1r5_Tj)
+![Gaby](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Personas/Persona%20-%20Lucas.png)
 
 # Solution Description
 
