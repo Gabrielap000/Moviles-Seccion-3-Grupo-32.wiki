@@ -10,6 +10,8 @@ To be able to relieve the pain point posed in the problem previously explained, 
 
 ## Revenue Model 
 
+The revenue model of our app could consist on being an ad-per-revenue, specifically pay-per-view (PPV). Different companies of various industries (retail, food, hospitality, etc ) can pay to advertise there 
+
 ## Value Proposal
 
 # PAS Structure
