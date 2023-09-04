@@ -1,7 +1,7 @@
 # Generalities
 ## Selected Problem
 
-Wether as a native or foreigner, resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the shortest route time wise (such as Waze or Google Maps), but there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if it will get you there in the shortest amount of time, be it by foot, car, bus, taxi or public transportation. This poses a risk, specifically a safety risk, since people can end up going through an unsafe place, where a crime is more likely to be committed, due to lack of awareness.
+Whether you are a native or foreigner, a resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the shortest route time (where the user can choose if its shortest the shortest route in terms of travel time or distance), such as Waze or Google Maps. Nonetheless, there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if they promise the shortest travel time, whether it is by foot, car, bus, taxi or public transportation. This poses a risk, specifically a safety risk, since individuals can end up going through an unsafe area, where the overall likelihood of a crime being committed is higher, all due to a lack of awareness.
 
 
 ## Proposed Solution
