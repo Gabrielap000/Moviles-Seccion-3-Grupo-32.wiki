@@ -16,7 +16,7 @@ The revenue model for our app will primarily rely on an advertising approach whi
 
 The objective of this revenue model is to allow companies from various industries, including retail, food, hospitality, and more, to advertise on the platform. The cost-per-view (CPV) for advertisers will be determined based on factors such as ad placement, targeting options, and the visibility of the ad within the app. 
 
-This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in there route, and shown as toasts ads at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
+This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
 
 ### Cost Model 
 
