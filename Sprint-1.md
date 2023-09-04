@@ -16,9 +16,11 @@ The objective of this revenue model is to allow companies from various industrie
 
 This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app.
 
+explain in what interface. modelo de costos. costo desarrollo del app
+
 ## Value Proposal
 
-According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives.”"
+According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives." Taking this into account, our
 
 # PAS Structure
 
