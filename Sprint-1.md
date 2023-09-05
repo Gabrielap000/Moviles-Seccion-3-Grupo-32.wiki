@@ -19,30 +19,41 @@ The objective of this revenue model is to allow companies from various industrie
 
 This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
 
-The second approach will consist on data monetization. Based on the type 4 business questions that we have established (and those that we think about along the way), the idea is that we are able to sell the users data that don't violate the privacy agreements to interest4ed third party countries. 
+The second approach will consist on data monetization. Based on the type 4 business questions that we have established (and those that we think about along the way), the idea is that we are able to sell anonymized users data that follows the privacy agreements and SLA which our users signed with our users. 
 
 ### Cost Model 
 
 When creating the cost value we thought of 3 basic components: the work force, the platform cost of where the would be launched, and the cost of the infrastructure. 
 
 Work force: 
-> Business Analyst Jr	
+> Business Analyst Jr
+	
 > Data Engineer Jr. 	
-> Programador Jr	
-> Programador Jr	
+
+> Developer Jr.
+
+> Developer Jr.
+
 > Data Scientist Jr. 	
+
 > (QA Engineer) Tester Jr.	
-> Desarrollador de Software	
+
+> Software Developer
+
 > UI/UX Designer	
-> Desarrollador de Software Senior / Project Manager	
+
+> Senior Software Developer / Project Manager
 
 Platforms: 	
 > App Store	
+
 > Google Store	
 
 Infrastructure: 
 > Azure SQL Data Base 	
+
 > Azure App Services	
+
 > Azure Virtual Machines	
   
 
