@@ -48,7 +48,7 @@ Infrastructure:
 
 ## Value Proposal
 
-According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives." Taking this into account the problem and solution, out value proposition would be the following: 
+According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives." Taking this into account the problem and solution, out value proposition would be the following: "Our app is the safest way to navigate and travel through Bogota, the capital city of Colombia. We do this by providing real-time safety heat maps that are made from data by both government sources and user inputs, ensuring the safest way to travel through the city. The recommended routes are meant to be able to guide you safely to your destination, giving you piece of mind. Your safety is our priority  "
 
 # PAS Structure
 
