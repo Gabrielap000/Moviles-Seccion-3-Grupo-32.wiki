@@ -236,3 +236,13 @@ At least 12
 | **App status and context** | The user is moving with the map enabled                                                                                            |
 | **Changes in the context** | The user enters in a zone without enough security data to display safety levels                                                    |
 | **System reaction**        | the app notifies the user about that situation saying that the app is currently unable to tell if he's in a dangerous zone or not. |
+
+
+
+| **Scenario Name**          | Low Battery                                                                                              |
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes**     | Resilience, Adaptability                                                                                                           |
+| **App status and context** | The app is currently in used and it downloads and uploads data to the cloud constantly                                                                                           |
+| **Changes in the context** | The user’s phone has low battery and has activated low battery mode
+                                                   |
+| **System reaction**        | The app pushes non-essential actions into a local queue to be done later, this means it doesn’t upload data (unless location is being shared due to safety concerns) and only downloads essential safety data |
