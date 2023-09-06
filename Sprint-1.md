@@ -159,15 +159,21 @@ The following questions are regarding app telemetry, since they all "help to mon
 Type two questions are "focused on improving the user experience in the daily usage/interaction (Mobile app development)." They are like the output for the user. Since out app is regarding safety, all the questions are safety related, and linked to outputs that the user would be interested in knowing. We think that the user would be interested in knowing the frequency that users report safety concerns on a route, the type of crimes that are usually committed on that street (its different if somebody was robbed or stabbed), the crimes that have happened in the last week, which streets in Bogota has the highest crime rates regarding crimes classified as felonies, and knowing the the last reported crime happened on a street they want to go to. All these data should be seen by the user, to make better informed decisions and have more tools to better navigate Bogota. 
 
 * How many days, on average, pass between user-reported safety concerns on specific routes?
+> When the interface that shows the specific route on the map is displayed, the person should be able to press all the individual streets and see the statistics. This should include on average how many days usually pass between safety concerns reported by users. 
 
 * How many crimes have been committed on that street, that have been reported, in the last week? 
+> When the interface that shows the specific route on the map is displayed, the user should be able to go to each individual street, and see various statistics. There should be an statistic which states how many crimes have been reported in the last week. 
 
 * In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified? 
-> Resource used to understand the classification of crimes: https://open.lib.umn.edu/criminallaw/chapter/1-4-classification-of-crimes/#:~:text=Crimes%20are%20generally%20graded%20into,element%20affects%20a%20crime's%20grading.
+> Additionally, in those statistics, the user should be able to see the classification of the crimes committed on the streets they are going to pass through. This needs an analytics engine, because most people do not know the difference between various classifications of crimes, therefore, the engine must help classify each crime depending on key words that the user wrote in the description of the crime. 
+
+>>  Resource used to understand the classification of crimes: https://open.lib.umn.edu/criminallaw/chapter/1-4-classification-of-crimes/#:~:text=Crimes%20are%20generally%20graded%20into,element%20affects%20a%20crime's%20grading.
+
+* Which streets have the highest rate of crime classified?
+> In the first interface, the heat-map which shows all of Bogota, one of the most important outputs is which streets have the highest rate of crime. 
 
 * Which streets have the highest rate of crime classified as felonies? 
-
-* How many days have passed since the last reported crime happened on that street? 
+> Additionally to what was stated in the previous answer, the user should also be able to choose if the heat map is based on amount of crimes in general, or if it should only focus on crimes of a specific category, making the overall heat map change for the user depending on this choice. They should be able to choose, what their default heat map is.
 
 ## Type 3 (Features analysis)
 
