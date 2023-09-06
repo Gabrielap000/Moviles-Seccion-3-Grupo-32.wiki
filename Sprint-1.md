@@ -17,9 +17,13 @@ The first is an advertising approach which is called pay-per-view (PPV). This mo
 
 The objective of this revenue model is to allow companies from various industries, including retail, food, hospitality, and more, to advertise on the platform. The cost-per-view (CPV) for advertisers will be determined based on factors such as ad placement, targeting options, and the visibility of the ad within the app. 
 
-This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
+This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads or banner type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
 
 The second approach will consist on data monetization. Based on the type 4 business questions that we have established (and those that we think about along the way), the idea is that we are able to sell anonymized users data that follows the privacy agreements and SLA which our users signed with our users. 
+
+Based on this, we created this revenue model with our predicted earnings. This model, and the following cost model, are both made taking into account that the predicted launch date is at the start of the 3rd quarter. 
+
+![RevenueModel](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Revenue%20Model.png)
 
 ### Cost Model 
 
@@ -57,7 +61,31 @@ Infrastructure:
 
 Based on this, and the fact that we took into account that the company developing the app was medium-sized, we came up with the following cost model. 
 
-![Cost Model](Fotos e Imagenes/Sprint1/Cost&Revenue/Cost Model.png)
+![Cost Model](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20Model.png)
+
+This model shows by quarter how much the company would spend on each person in the work force, for the subscription in each platform and how much we would pay azure for its services.
+
+Additionally, we also made this model, which shows the total cost per quarter. 
+
+![CostPerQuarter](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20Model%20by%20Quarter.png)
+
+> It is important to take into account that to calculate the total cost of azure we used the azure calculator found in the following link: https://azure.microsoft.com/en-us/pricing/calculator/?ef_id=_k_Cj0KCQjwgNanBhDUARIsAAeIcAvkG3Q4hTy3WNUV-5Cqrr5e-IjikSpTIyNv0LF_mWoYRTcPy6O7m_0aAmQUEALw_wcB_k_&OCID=AIDcmm3804ythc_SEM__k_Cj0KCQjwgNanBhDUARIsAAeIcAvkG3Q4hTy3WNUV-5Cqrr5e-IjikSpTIyNv0LF_mWoYRTcPy6O7m_0aAmQUEALw_wcB_k_&gclid=Cj0KCQjwgNanBhDUARIsAAeIcAvkG3Q4hTy3WNUV-5Cqrr5e-IjikSpTIyNv0LF_mWoYRTcPy6O7m_0aAmQUEALw_wcB
+
+> Furthermore, for the average cost of each person in the workforce we used various links to calculate this value, including: 
+
+https://co.talent.com/salary?job=tester#:~:text=%C2%BFCu%C3%A1nto%20gana%20un%20Tester%20en%20Colombia%3F&text=El%20salario%20tester%20promedio%20en%20Colombia%20es%20de%20%2433.000.
+
+https://orientacion.universia.net.co/infodetail/orientacion/orientacion_vocacional/cuanto-ganan-los-desarrolladores-de-softwares-en-colombia-6730.html
+
+https://uniandes.hcmifactum.com/#/login
+
+> Finally, to know how much each platform cost annually, we used the following link: https://www.spaceotechnologies.com/blog/cost-to-put-app-on-app-store/
+
+In conclusion, this is the expected revenue vs cost model of the two years. As expected, there is a loss at the beginning, since the app hasn't been launched yet, but as after the launch, the revenue will slowly start to surpass the expenses. 
+
+![Revenue vs Cost](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20vs%20Revenue%20Model.png)
+
+> For a more detailed explanation of the models, you can refer to the following [excel](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20and%20Revenue%20Model.xlsx)
   
 
 ## Value Proposal
