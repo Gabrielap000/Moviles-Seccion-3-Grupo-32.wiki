@@ -257,3 +257,31 @@ At least 12
 | **App status and context** | The mobile app is currently downloading data from a remote server                                                                                        	|
 | **Changes in the context** | The user’s phone has no available disk space to store new information                                                	|
 | **System reaction**    	| The mobile app notifies the user about this and begins offloading non essential app data to a remote server |
+
+| **Scenario Name**      	|                                                                                           	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|                                                                                                       	|
+| **App status and context** |                                                                                        	|
+| **Changes in the context** |                                               	|
+| **System reaction**    	|  |
+
+| **Scenario Name**      	|                                                                                           	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|                                                                                                       	|
+| **App status and context** |                                                                                        	|
+| **Changes in the context** |                                               	|
+| **System reaction**    	|  |
+
+| **Scenario Name**      	|                                                                                           	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|                                                                                                       	|
+| **App status and context** |                                                                                        	|
+| **Changes in the context** |                                               	|
+| **System reaction**    	|  |
+
+| **Scenario Name**      	|                                                                                           	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|                                                                                                       	|
+| **App status and context** |                                                                                        	|
+| **Changes in the context** |                                               	|
+| **System reaction**    	|  |
