@@ -258,26 +258,28 @@ At least 12
 | **Changes in the context** | The user’s phone has no available disk space to store new information                                                	|
 | **System reaction**    	| The mobile app notifies the user about this and begins offloading non essential app data to a remote server |
 
-| **Scenario Name**      	|                                                                                           	|
+| **Scenario Name**      	|  Weak Network Connection                                                                                         	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Quality Attributes** 	|                                                                                                       	|
-| **App status and context** |                                                                                        	|
-| **Changes in the context** |                                               	|
-| **System reaction**    	|  |
+| **Quality Attributes** 	|  Performance, Resilience                                                                                                     	|
+| **App status and context** |     The user is using the app using a network connection                                                                                  	|
+| **Changes in the context** |      The strength of the network signal drops significantly, causing delays in data retrieval and updates.                                        	|
+| **System reaction**    	| The app displays a message, letting the user know that they have a bad network connection. Afterwards, the app prioritizes essential safety related data.  |
 
-| **Scenario Name**      	|                                                                                           	|
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Quality Attributes** 	|                                                                                                       	|
-| **App status and context** |                                                                                        	|
-| **Changes in the context** |                                               	|
-| **System reaction**    	|  |
 
-| **Scenario Name**      	|                                                                                           	|
+
+| **Scenario Name**      	|  Unexpected App Crash                                                                                    	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Quality Attributes** 	|                                                                                                       	|
-| **App status and context** |                                                                                        	|
-| **Changes in the context** |                                               	|
-| **System reaction**    	|  |
+| **Quality Attributes** 	|     Resilience, Reliability                                                                                                  	|
+| **App status and context** |      The user is actively using the app.                                                                               	|
+| **Changes in the context** |   The app crashes unexpectedly due to a software issue.                                             	|
+| **System reaction**    	|   The app should generate a report on the error and automatically sends it to the development team so that they can analyze it, and see if it is a recurring problem. |
+
+| **Scenario Name**      	|    Change Request for the language used in the app                                                                                       	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|    Adaptability, User experience                                                                                                    	|
+| **App status and context** |      The user is using the app and sees the data in a certain language.                                                                                   	|
+| **Changes in the context** |             The user requests a language change for the app.                                   	|
+| **System reaction**    	|  The app should update the interface with the new language and sends the user a message with a confirmation message. |
 
 | **Scenario Name**      	|                                                                                           	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
