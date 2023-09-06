@@ -281,9 +281,9 @@ At least 12
 | **Changes in the context** |             The user requests a language change for the app.                                   	|
 | **System reaction**    	|  The app should update the interface with the new language and sends the user a message with a confirmation message. |
 
-| **Scenario Name**      	|                                                                                           	|
+| **Scenario Name**      	|      High resource usage                                                                                 	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Quality Attributes** 	|                                                                                                       	|
+| **Quality Attributes** 	|  Efficiency, Performance                                                                                                      	|
 | **App status and context** |                                                                                        	|
-| **Changes in the context** |                                               	|
+| **Changes in the context** |   The app slows down, since it has experienced a spike in resource usage.                                             	|
 | **System reaction**    	|  |
