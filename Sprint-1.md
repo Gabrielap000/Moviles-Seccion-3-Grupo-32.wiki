@@ -238,10 +238,16 @@ At least 12
 | **System reaction**        | the app notifies the user about that situation saying that the app is currently unable to tell if he's in a dangerous zone or not. |
 
 
-
 | **Scenario Name**      	| Low Battery                                                                                              	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **Quality Attributes** 	| Resilience, Adaptability                                                                                                        	|
-| **App status and context** | The app is currently in used and it downloads and uploads data to the cloud constantly                                                                                        	|
+| **App status and context** | The mobile app is currently in used and it downloads and uploads data to the cloud constantly                                                                                        	|
 | **Changes in the context** | The user’s phone has low battery and has activated low battery mode                                                	|
-| **System reaction**    	| The app pushes non-essential actions into a local queue to be done later, this means it doesn’t upload data (unless location is being shared due to safety concerns) and only downloads essential safety data |
+| **System reaction**    	| The mobile app pushes non-essential actions into a local queue to be done later, this means it doesn’t upload data (unless location is being shared due to safety concerns) and only downloads essential safety data |
+
+| **Scenario Name**      	| Lack of Disk Space                                                                                              	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	| Resilience, Performance                                                                                                        	|
+| **App status and context** | The mobile app is currently downloading data from a remote server                                                                                        	|
+| **Changes in the context** | The user’s phone has no available disk space to store new information                                                	|
+| **System reaction**    	| The mobile app notifies the user about this and begins offloading non essential app data to a remote server |
