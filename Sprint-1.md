@@ -73,11 +73,11 @@ Additionally, we also made this model, which shows the total cost per quarter.
 
 > Furthermore, for the average cost of each person in the workforce we used various links to calculate this value, including: 
 
-https://co.talent.com/salary?job=tester#:~:text=%C2%BFCu%C3%A1nto%20gana%20un%20Tester%20en%20Colombia%3F&text=El%20salario%20tester%20promedio%20en%20Colombia%20es%20de%20%2433.000.
+> https://co.talent.com/salary?job=tester#:~:text=%C2%BFCu%C3%A1nto%20gana%20un%20Tester%20en%20Colombia%3F&text=El%20salario%20tester%20promedio%20en%20Colombia%20es%20de%20%2433.000.
 
-https://orientacion.universia.net.co/infodetail/orientacion/orientacion_vocacional/cuanto-ganan-los-desarrolladores-de-softwares-en-colombia-6730.html
+> https://orientacion.universia.net.co/infodetail/orientacion/orientacion_vocacional/cuanto-ganan-los-desarrolladores-de-softwares-en-colombia-6730.html
 
-https://uniandes.hcmifactum.com/#/login
+> https://uniandes.hcmifactum.com/#/login
 
 > Finally, to know how much each platform cost annually, we used the following link: https://www.spaceotechnologies.com/blog/cost-to-put-app-on-app-store/
 
@@ -174,6 +174,7 @@ Type two questions are "focused on improving the user experience in the daily us
 These questions have the objective of helping "the business decide about the implementation of a new feature or removal/update of an existing one (Mobile app development)." These questions are for the business, so the answer tends to be for internal use, which the development team with use to make informed decisions on app features. All of the following questions would help the development team make an informed decision regarding app features and functionalities. 
 
 * Which core functionality is being used in average less than 10 times in a week by the users?
+> This helps the developing team know which functionalities are not being used as much, so that maybe they can decide to either get rid of those functionalities, make them better, or market them more/differently. 
 
 * Which is the least used core functionality? How many times is it being used? 
 
