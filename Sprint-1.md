@@ -245,5 +245,4 @@ At least 12
 | **App status and context** | The app is currently in used and it downloads and uploads data to the cloud constantly                                                                                           |
 | **Changes in the context** | The user’s phone has low battery and has activated low battery mode
 |
-| **System reaction**        | The app pushes non-essential actions into a local queue to be done later, this means it doesn’t upload data (unless location is being shared due to safety concerns) and only downloads essential safety data
-|
+| **System reaction**        | The app pushes non-essential actions into a local queue to be done later, this means it doesn’t upload data (unless location is being shared due to safety concerns) and only downloads essential safety data. |
