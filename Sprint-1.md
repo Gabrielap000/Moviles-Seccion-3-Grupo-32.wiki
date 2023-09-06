@@ -150,7 +150,7 @@ The following questions are regarding app telemetry, since they all "help to mon
 
 * What the average time of loading of the app during peak hours?
 
-* What is the average response time to user interactions within the app? 
+* What is the average response time to user interactions within the app during 1 and 2 pm? 
 
 * What is the average app usage time per day?
 
