@@ -152,7 +152,7 @@ The following questions are regarding app telemetry, since they all "help to mon
 
 * What is the average response time to user interactions within the app? 
 
-* What is the average app usage time?
+* What is the average app usage time per week?
 
 ## Type 2 (Direct User Experience Improvement)
 
