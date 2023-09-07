@@ -288,16 +288,4 @@ At least 12
 | **Changes in the context** |   The app slows down, since it has experienced a spike in resource usage.                                             	|
 | **System reaction**    	| The app is able to detect the high usage of resources, and the spike anomaly. It is then able to take action, so that it is able to reduce its own footprint. Furthermore, it should also be able to notify the user through an banner ad about the high resource usage, and suggest that they close other background apps to improve performance.|
 
-| **Scenario Name**      	|                                                                                       	|
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Quality Attributes** 	|                                                                                                       	|
-| **App status and context** |                                                                                       	|
-| **Changes in the context** |                                             	|
-| **System reaction**    	|  |
 
-| **Scenario Name**      	|                                                                                       	|
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **Quality Attributes** 	|                                                                                                       	|
-| **App status and context** |                                                                                       	|
-| **Changes in the context** |                                             	|
-| **System reaction**    	|  |
