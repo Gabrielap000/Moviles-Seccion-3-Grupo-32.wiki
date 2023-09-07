@@ -278,15 +278,15 @@ At least 12
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **Quality Attributes** 	|    Adaptability, User experience                                                                                                    	|
 | **App status and context** |      The user is using the app and sees the data in a certain language.                                                                                   	|
-| **Changes in the context** |             The user requests a language change for the app.                                   	|
+| **Changes in the context** |        The user requests a language change for the app.                                   	|
 | **System reaction**    	|  The app should update the interface with the new language and sends the user a message with a confirmation message. |
 
 | **Scenario Name**      	|      High resource usage                                                                                 	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **Quality Attributes** 	|  Efficiency, Performance                                                                                                      	|
-| **App status and context** |    The user uses many apps, and never deletes anythings.                                                                                     	|
+| **App status and context** |    The user is actively using the app for a very long time.                                                                                    	|
 | **Changes in the context** |   The app slows down, since it has experienced a spike in resource usage.                                             	|
-| **System reaction**    	|  |
+| **System reaction**    	| The app is able to detect the high usage of resources, and the spike anomaly. It is then able to take action, so that it is able to reduce its own footprint. Furthermore, it should also be able to notify the user through an banner ad about the high resource usage, and suggest that they close other background apps to improve performance.|
 
 | **Scenario Name**      	|                                                                                       	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
