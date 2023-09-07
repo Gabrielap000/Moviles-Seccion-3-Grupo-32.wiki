@@ -225,7 +225,18 @@ Type 5 questions are those that are "meant to answer more than one topic from th
 ![VD_Map](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/VD.png)
 
 # Functional Scenarios
-At least 12
+
+Below, there are 14 functional scenarios which are like user stories. Each scenario needs to have the following components:
+
+The person (Who)
+
+The context ()
+
+What she/he wants to do? (What)
+
+Why she/he wants to do it? (Why)
+
+Principalmente debe tener: La persona, el contexto (de la app y de la persona), lo que quiere hacer, una descripción detallada del recorrido que quiere hacer y el porqué quiere hacer eso. Por ejemplo: Felipe, como usuario de tu app, cuando la app este funcionando y yo este haciendo x cosa, quiero poder hacer y. Para esto quiero abrir x funcionalidad (describir detalladamente los pasos a seguir), para x (dar una justificación)
 
 # Quality Scenarios
 
