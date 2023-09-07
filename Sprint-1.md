@@ -287,3 +287,19 @@ At least 12
 | **App status and context** |                                                                                        	|
 | **Changes in the context** |   The app slows down, since it has experienced a spike in resource usage.                                             	|
 | **System reaction**    	|  |
+
+
+| **Scenario Name**      	|  High traffic during rush hours                                                                                  	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|     Adaptability, flexibility                                                                                                 	|
+| **App status and context** |      A foreign visitor opens the app to navigate in Bogotá.                                                                               	|
+| **Changes in the context** |   The app experiences a significant increase in traffic and data requests due to the high number of users on the road.                                             	|
+| **System reaction**    	|   The app's infrastructure should scale dynamically to handle the increased load, ensuring that it remains available and responsive even during peak traffic hours. |
+
+
+| **Scenario Name**      	|  Lack of memory while navigating                                                                                    	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|   Performance, Resilience                                                                                                   	|
+| **App status and context** |      The user is using the app actively.                                                                               	|
+| **Changes in the context** |   The user's phone is running out of available memory due to multiple apps running simultaneously.                                             	|
+| **System reaction**    	|   The app, recognizing the limited memory, optimizes its memory usage by clearing unnecessary caches and minimizing background processes. It ensures that essential safety features and map data remain accessible to the user, even with limited memory resources. |
