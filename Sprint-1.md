@@ -230,13 +230,46 @@ Below, there are 14 functional scenarios which are like user stories. Each scena
 
 The person (Who)
 
-The context ()
+The context (How)
 
 What she/he wants to do? (What)
 
 Why she/he wants to do it? (Why)
 
-Principalmente debe tener: La persona, el contexto (de la app y de la persona), lo que quiere hacer, una descripción detallada del recorrido que quiere hacer y el porqué quiere hacer eso. Por ejemplo: Felipe, como usuario de tu app, cuando la app este funcionando y yo este haciendo x cosa, quiero poder hacer y. Para esto quiero abrir x funcionalidad (describir detalladamente los pasos a seguir), para x (dar una justificación)
+| **Functional Scenario**          |                                                                                                                           |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |                                                                                                               |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
+
+| **Functional Scenario**          |                                                                                                                           |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |                                                                                                               |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
+
+| **Functional Scenario**          |                                                                                                                           |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |                                                                                                               |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
+
+| **Functional Scenario**          |                                                                                                                           |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |                                                                                                               |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
+
+| **Functional Scenario**          |                                                                                                                           |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |                                                                                                               |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
 
 # Quality Scenarios
 
