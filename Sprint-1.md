@@ -236,12 +236,12 @@ What she/he wants to do? (What)
 
 Why she/he wants to do it? (Why)
 
-| **Functional Scenario**          |    Lucas, as a user of the app,                                                                                                                       |
+| **Functional Scenario**          |   Lucas, as a user of your app, when the app is functioning and the system is not overload, and I'm hiking in a remote area, I want to be able to verify if my current location is safe. For this, I want to open the "Safety Map" functionality, with my location enabled, and view the safety information of the zone, so that I can feel assurance and have piece of mind during my hike.                                                                                                                     |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |    Lucas                                                                                                           |
-| **How** |                                                                  |
-| **What** |                                                                   |
-| **Why**        |  |
+| **How** |    By opening the app, which is functioning, when the system is not overload                                                              |
+| **What** |  Verify if his current location is safe by opening the "Safety Map" functionality, enabling his location, and viewing safety information for the zone he's in.                                                                 |
+| **Why**        | To feel assurance and have piece of mind during my hike  |
 
 | **Functional Scenario**          |                                                                                                                        |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -327,6 +327,7 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | **App status and context** | The mobile app is currently downloading data from a remote server                                                                                        	|
 | **Changes in the context** | The user’s phone has no available disk space to store new information                                                	|
 | **System reaction**    	| The mobile app notifies the user about this and begins offloading non essential app data to a remote server |
+
 
 | **Scenario Name**      	|  Weak Network Connection                                                                                         	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
