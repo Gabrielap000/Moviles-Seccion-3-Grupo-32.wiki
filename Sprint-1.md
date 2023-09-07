@@ -292,7 +292,7 @@ At least 12
 | **Scenario Name**      	|  High traffic during rush hours                                                                                  	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **Quality Attributes** 	|     Adaptability, flexibility                                                                                                 	|
-| **App status and context** |      A foreign visitor opens the app to navigate in Bogotá.                                                                               	|
+| **App status and context** |      The user is using the app during rush hours.                                                                               	|
 | **Changes in the context** |   The app experiences a significant increase in traffic and data requests due to the high number of users on the road.                                             	|
 | **System reaction**    	|   The app's infrastructure should scale dynamically to handle the increased load, ensuring that it remains available and responsive even during peak traffic hours. |
 
