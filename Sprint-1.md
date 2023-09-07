@@ -229,6 +229,18 @@ At least 12
 
 # Quality Scenarios
 
+Hereunder, there are 14 quality scenarios, which "should be described from a potential race condition (Mobile app development)". Each scenario needs to have the following 5 components:
+
+> Scenario name
+
+> Quality attributes involved in the scenario
+
+> App status and context
+
+> Changes in the context (includes what the persona is doing)
+
+> System reaction to the changes in the context
+
 | **Scenario Name**          | Lack of Location in the GPS                                                                                                                            |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Quality Attributes**     | Performance, resilience                                                                                                                                |
