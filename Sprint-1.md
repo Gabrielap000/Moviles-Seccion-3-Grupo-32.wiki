@@ -271,6 +271,20 @@ Why she/he wants to do it? (Why)
 | **What** |                                                                   |
 | **Why**        |  |
 
+| **Functional Scenario**          |                                                                                                                          |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |       Niels                                                                                                         |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
+
+| **Functional Scenario**          |                                                                                                                          |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |       Leticia                                                                                                         |
+| **How** |                                                                  |
+| **What** |                                                                   |
+| **Why**        |  |
+
 # Quality Scenarios
 
 Hereunder, there are 14 quality scenarios, which "should be described from a potential race condition (Mobile app development)". Each scenario needs to have the following 5 components:
