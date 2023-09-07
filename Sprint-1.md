@@ -236,7 +236,7 @@ What she/he wants to do? (What)
 
 Why she/he wants to do it? (Why)
 
-| **Functional Scenario**          |                                                                                                                           |
+| **Functional Scenario**          |    Lucas, as a user of the app,                                                                                                                       |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |    Lucas                                                                                                           |
 | **How** |                                                                  |
