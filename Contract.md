@@ -25,3 +25,18 @@ Does not do their part and does not explain:
 
 Does not do their part on time: 
 
+
+
+## Signatures
+
+* Juan Felipe Patiño
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
