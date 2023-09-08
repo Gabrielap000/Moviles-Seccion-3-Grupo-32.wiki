@@ -421,3 +421,18 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | *App status and context* |  The user is attempting to sign - in to the app to log into their account.                                                                                      	|
 | *Changes in the context* |  The user enters credentials that are invalid.                                            	|
 | *System reaction*    	| It identifies that the credentials are invalid because the username and password don't match or because the username does not exist. It notifies the user that the log in wasn't successful since the password and username don't match. (It does not give out more details.)    |
+
+| **Scenario Name**      	|  High traffic during rush hours                                                                                  	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|     Adaptability, flexibility                                                                                                 	|
+| **App status and context** |      A foreign visitor opens the app to navigate in Bogotá.                                                                               	|
+| **Changes in the context** |   The app experiences a significant increase in traffic and data requests due to the high number of users on the road.                                             	|
+| **System reaction**    	|   The app's infrastructure should scale dynamically to handle the increased load, ensuring that it remains available and responsive even during peak traffic hours. |
+
+
+| **Scenario Name**      	|  Lack of memory while navigating                                                                                    	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|   Performance, Resilience                                                                                                   	|
+| **App status and context** |      The user is using the app actively.                                                                               	|
+| **Changes in the context** |   The user's phone is running out of available memory due to multiple apps running simultaneously.                                             	|
+| **System reaction**    	|   The app, recognizing the limited memory, optimizes its memory usage by clearing unnecessary caches and minimizing background processes. It ensures that essential safety features and map data remain accessible to the user, even with limited memory resources. |
