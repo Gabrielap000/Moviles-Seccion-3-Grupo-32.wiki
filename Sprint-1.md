@@ -122,7 +122,7 @@ According to Micheal Skok, the value proposition is "a positioning statement tha
 
 ![Persona Lucas](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Personas/Persona%20-%20Lucas.png)
 
-![Rodrigo Persona](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Personas/New%20persona%20Gustavo%20Cesar.jpg)
+![Rodrigo Persona](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Rodrigo%20Persona%20GC.jpg)
 
 ![Gwen Persona](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS3/Personas/Vegetarian%20Persona.png)
 
