@@ -13,3 +13,6 @@ The RACI has 4 components:
 > Consulted: The person who knows the most on the topic. 
 
 > Informed: The person who will revise that activity. 
+
+## 
+Correctly cite all information that is used. DON´T plagiarize anything. 
