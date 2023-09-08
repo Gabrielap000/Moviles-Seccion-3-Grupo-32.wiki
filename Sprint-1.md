@@ -289,7 +289,7 @@ Why she/he wants to do it? (Why)
 | **What** |                                                                   |
 | **Why**        |  |
 
-| **Functional Scenario**     Nils, as a user of the app, when the app is functioning and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.      |                                                                                                                          |
+| **Functional Scenario**  |            Nils, as a user of the app, when the app is functioning and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.                                                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Niels                                                                                                         |
 | **How** |                 By opening the app, which is functioning, when the system is not overloaded                                                 |
