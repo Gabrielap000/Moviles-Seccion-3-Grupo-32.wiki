@@ -283,12 +283,13 @@ Why she/he wants to do it? (Why)
 | **Why**        |  |
 
 
-| **Functional Scenario**  |            Nils, as a user of the app, when the app is functioning, and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.                                                                                                              |
+| **Functional Scenario**  |            Niels, as a user of the app, when the app is functioning, and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.                                                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Niels                                                                                                         |
 | **How** |                 By opening the app, which is functioning, when the system is not overloaded                                                 |
 | **What** |      And easy to get button that opens a form that allows to input the location, type of danger and the date when the incident took place.                                                              |
 | **Why**        | To contribute to the current data and get people to avoid getting robbed |
+
 
 | **Functional Scenario**  |            Leticia, as a user of the app, she frequently navigates the city for work. I know that some areas of the city can be unsafe, therefore, I want to open the app to identify through the heat map the zones that may be dangerous on the city so I can get to my work place as safe as possible.                                                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
