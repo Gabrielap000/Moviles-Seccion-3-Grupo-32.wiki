@@ -373,8 +373,8 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | **Scenario Name**      	|      Red-Green Color Blindness                                                                                 	|
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **Quality Attributes** 	|  Accessibility, Adaptability                                                                                                      	|
-| **App status and context** |    The app is showing a colored heatmap made of shades of red, yellow and green with a the different areas of Bogotá.                                                                                	|
-| **Changes in the context** |   The user can't distinguish red from green due to red-green color blindness, he goes to the settings in the accesibility options, to the 'visual disabilities' section and checks 'red-green colorblindness'.                                             	|
-| **System reaction**    	| The checkbox appears as ckecked, the app reloads the map with different shades adapted to this type of blindness while showing a message on the screen that says 'we are currently reloading the map based on your preferences' and then shows the map again with the new colors and a pop-up saying 'the map has been reloaded according to your preferences'.|
+| **App status and context** |    The app is showing a colored heatmap made of shades of red, yellow and green representing the different areas of Bogotá.                                                                                	|
+| **Changes in the context** |   The user can't distinguish red from green due to red-green color blindness, he goes to the settings in the accessibility options, to the 'visual disabilities' section and checks 'red-green colorblindness'.                                             	|
+| **System reaction**    	| The checkbox appears as checked, the app reloads the map with different shades adapted to this type of blindness while showing a message on the screen that says 'we are currently reloading the map based on your preferences' and then shows the map again with the new colors and a pop-up saying 'the map has been reloaded according to your preferences'.|
 
 
