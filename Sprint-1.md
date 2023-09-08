@@ -275,12 +275,6 @@ Why she/he wants to do it? (Why)
 | **What** |    Wants to see an interface within the app that provides information on the safety level of the best tourist attractions in Bogota, and there surrounding areas.                                                             |
 | **Why**        | To make informed decisions and plan for my trip accordingly.  |
 
-| **Functional Scenario**          |                                                                                                                           |
-|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Who**     |     Felipe                                                                                                            |
-| **How** |                                                                  |
-| **What** |                                                                   |
-| **Why**        |  |
 
 
 | **Functional Scenario**  |            Niels, as a user of the app, when the app is functioning, and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.                                                                                                              |
