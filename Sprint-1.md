@@ -303,6 +303,14 @@ Why she/he wants to do it? (Why)
 | **What** |                                                                   |
 | **Why**        |  |
 
+
+| **Functional Scenario**      	|   Juan Felipe, as user of your app, when the app is functioning and the system is not overload, I want to be able to get a route from Point A to Point B safely. Through the “Itinerary” functionality and the “Settings” I want to be able to use headphones to get a voice guide in Spanish as I walk and listen to music from another App along.                                                                                                                 	|
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who** 	|	Juan Felipe, a native in an area of Bogotá he doesn’t know                                                                                               	|
+| **How** |	By opening the app, clicking Itinerary and entering my current location and destination, and then clicking walk now with the voice guide option active                                                          	|
+| **What** |  Have a constant audio guide as I walk which tells me where to turn and when I’ve arrived while also being able to listen to music.                                                             	|
+| **Why**    	| So that I can walk with headphones and not worry about having correctly memorized the path or getting lost while also having a good time listening to music. |
+
 # Quality Scenarios
 
 Hereunder, there are 14 quality scenarios, which "should be described from a potential race condition (Mobile app development)". Each scenario needs to have the following 5 components:
