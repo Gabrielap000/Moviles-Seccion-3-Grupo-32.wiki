@@ -45,6 +45,6 @@ Does not do their part on time:
 
 * Gabriela Paez
 
-* 
+* Gwenaëlle Ancel
 
 * 
