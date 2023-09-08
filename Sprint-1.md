@@ -363,4 +363,11 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | **Changes in the context** |   The app slows down, since it has experienced a spike in resource usage.                                             	|
 | **System reaction**    	| The app is able to detect the high usage of resources, and the spike anomaly. It is then able to take action, so that it is able to reduce its own footprint. Furthermore, it should also be able to notify the user through an banner ad about the high resource usage, and suggest that they close other background apps to improve performance.|
 
+| **Scenario Name**      	|      Low luminosity                                                                                 	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality Attributes** 	|  Visibility, Adaptability                                                                                                      	|
+| **App status and context** |    The app is showing an itinerary on a colored map with a lot of different visual indications that often change.                                                                                	|
+| **Changes in the context** |   The weather changes and gets really sunny, the system of the phone automatically reacts to the change of light and puts the luminosity to minimum.                                             	|
+| **System reaction**    	| The app sends a popup to the user saying that the luminosity is low and adapts the colors, contours and contrast to be more readable.|
+
 
