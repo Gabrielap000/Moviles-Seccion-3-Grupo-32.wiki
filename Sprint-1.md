@@ -150,11 +150,11 @@ The following questions are regarding app telemetry, since they all "help to mon
 
 * What is the frequency of user-reported bugs in a day? 
 
-* What is the most common cause of app crashes at peak hours?
+* What is the most common cause of app crashes at peak hours in a week?
 
-* What the average time of loading of the app during peak hours?
+* What the average time of loading of the app during peak hours in a day?
 
-* What is the average response time to user interactions within the app during 1 and 2 pm? 
+* What is the average response time to user interactions within the app during 1 and 2 pm in a day? 
 
 * What is the average app usage time per day?
 
