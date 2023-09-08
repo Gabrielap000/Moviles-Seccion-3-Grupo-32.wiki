@@ -321,6 +321,13 @@ Why she/he wants to do it? (Why)
 | what                | check all the travels she got done, to see the route she did, the duration and the date and hour of the travel                                                                                                                                                                    |
 | why                 | To have information about her safety along the time and saving it if its necesary.                                                                                                                                                                                                |
 
+| Functional Scenario | Itzell as an user of the app, when the app is functioning and the system is not overload i want to be able to report if something unsafe happened nearby me or it happend to me in the area. |
+|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Who                 | Itzell, a foreign student that's worried about her safety in the city of Bogotá                                                                                                              |
+| How                 | When she's into a safe route she can open the report panel.                                                                                                                                  |
+| what                | report an unsafe situation that she saw in the area of her travel.                                                                                                                           |
+| why                 | to help others to be aware of the current situation of the areas that she travels.                                                                                                           |
+
 # Quality Scenarios
 
 Hereunder, there are 14 quality scenarios, which "should be described from a potential race condition (Mobile app development)". Each scenario needs to have the following 5 components:
