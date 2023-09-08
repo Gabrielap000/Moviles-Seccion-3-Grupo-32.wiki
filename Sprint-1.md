@@ -289,12 +289,12 @@ Why she/he wants to do it? (Why)
 | **What** |                                                                   |
 | **Why**        |  |
 
-| **Functional Scenario**          |                                                                                                                          |
+| **Functional Scenario**     Nils, as a user of the app, when the app is functioning and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.      |                                                                                                                          |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Niels                                                                                                         |
-| **How** |                                                                  |
-| **What** |                                                                   |
-| **Why**        |  |
+| **How** |                 By opening the app, which is functioning, when the system is not overloaded                                                 |
+| **What** |      And easy to get button that opens a form that allows to input the location, type of danger and date when happen.                                                              |
+| **Why**        | To contribute to the current data and get people to avoid getting robbed |
 
 | **Functional Scenario**          |                                                                                                                          |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
