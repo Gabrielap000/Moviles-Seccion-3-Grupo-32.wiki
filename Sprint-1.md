@@ -128,7 +128,7 @@ According to Micheal Skok, the value proposition is "a positioning statement tha
 
 ## Analytics
 
-![Analythic Persona](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Analythic%20Persona.jpg)
+![Analythic Persona](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Analythic%20Persona.png)
 
 # Empathy Maps
 
