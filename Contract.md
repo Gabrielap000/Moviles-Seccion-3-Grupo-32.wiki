@@ -31,7 +31,7 @@ Does not do their part on time:
 
 * Juan Felipe Patiño
 
-* 
+* Juan Martin Santos Ayala
 
 * 
 
