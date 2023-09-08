@@ -314,6 +314,13 @@ Why she/he wants to do it? (Why)
 | *What* |    Be able to receive notifications when I am approaching a zone which poses a safety risk.                                                                |
 | *Why*        | To be able to make an informed decision, on whether that is the path I want to take or if I want to go to that place.|
 
+| Functional Scenario | Itzell as an user of the app, when the app is functioning and the system is not overload i want to be able to track all my travels in the 'My travels' functionality because it's important that is something happens to me the information about my travel its saved in the app. |
+|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Who                 | Itzell, a foreign student that's worried about her safety in the city of Bogotá                                                                                                                                                                                                   |
+| How                 | By opening the functionality of 'my travels' when the system is working propertly                                                                                                                                                                                                 |
+| what                | check all the travels she got done, to see the route she did, the duration and the date and hour of the travel                                                                                                                                                                    |
+| why                 | To have information about her safety along the time and saving it if its necesary.                                                                                                                                                                                                |
+
 # Quality Scenarios
 
 Hereunder, there are 14 quality scenarios, which "should be described from a potential race condition (Mobile app development)". Each scenario needs to have the following 5 components:
@@ -431,3 +438,4 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | **App status and context** |      The user is using the app actively.                                                                               	|
 | **Changes in the context** |   The user's phone is running out of available memory due to multiple apps running simultaneously.                                             	|
 | **System reaction**    	|   The app, recognizing the limited memory, optimizes its memory usage by clearing unnecessary caches and minimizing background processes. It ensures that essential safety features and map data remain accessible to the user, even with limited memory resources. |
+
