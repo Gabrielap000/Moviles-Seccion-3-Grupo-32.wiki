@@ -247,6 +247,20 @@ Why she/he wants to do it? (Why)
 | **What** |  Verify if his current location is safe by opening the "Safety Map" functionality, enabling his location, and viewing safety information for the zone he's in.                                                                 |
 | **Why**        | To feel assurance and have piece of mind during my hike  |
 
+| **Functional Scenario**          |   Gwen, as a user of your app which is terrible at understanding my surroundings, when the app is functioning and the system is not overload, I want to be able to get from point A to point B safely and easily. For this, I want to open the "Itinerary" functionality with my location enabled, enter point A and point B and then follow the instructions to get to my destination.                                                                                                                     |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |    Gwen                                                                                                           |
+| **How** |    By opening the app, clicking on Itinerary and entering my current location and destination, then clicking on 'zoomed-in itinerary'.                                                            |
+| **What** |  Have very cleared instructions such as a zoomed-in map with my localization represented as an arrow and the path I have to take in the next minutes indicated and the names of the street I'm in and the next one displayed and the distance between my next change of directions, ... .                                                                 |
+| **Why**        | To understand the itinerary without knowing the area and the name of the streets in advance and only focusing on not getting lost since I know that I'm only taking the safest paths |
+
+| **Functional Scenario**          |   Sebastian, as a user of your app with a good visual memory, when the app is functioning and the system is not overload, I want to be able to get from point A to point B safely and easily. For this, I want to open the "Itinerary" functionality with my location enabled, enter point A and point B and then see a complete itinerary that I can memorize.                                                                                                                     |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Who**     |    Gwen                                                                                                           |
+| **How** |    By opening the app, clicking on Itinerary and entering my current location and destination, then clicking on 'full itinerary'.                                                            |
+| **What** |  Have a complete vision of my itinerary (in one screen) in a different color/light as part of a more complete map, with the names of each street and the distance I should use it for written clearly next to the corresponding segment of the map.                                                                 |
+| **Why**        | To memorize the itinerary and be able to not use my phone in the streets (I'm scared of getting robbed) and look like I know what I'm doing to blend in better. |
+
 | **Functional Scenario**          |                                                                                                                        |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |      Hanna                                                                                                            |
