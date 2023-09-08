@@ -448,3 +448,21 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | **Changes in the context** |   The user's phone is running out of available memory due to multiple apps running simultaneously.                                             	|
 | **System reaction**    	|   The app, recognizing the limited memory, optimizes its memory usage by clearing unnecessary caches and minimizing background processes. It ensures that essential safety features and map data remain accessible to the user, even with limited memory resources. |
 
+# Ethics Component
+
+In the following video we have all reflected and talked about the personal ethical concerns, the professional ethical concerns, the environmental and social concerns of our product and the ethical implications of our product in the world and the people.
+
+Link to Video
+
+# Final Details
+
+## Work Distribution
+
+In the case of the First Sprint and its corresponding Micro-Sprints we worked mainly through whatsapp for coordinating however we've created a Trello to showcase this information clearly. The use of Trello has been approved by Mario for this Sprint, but we will be using the Github included tools in the future Sprint that include work on the repository, not just the wiki. Similarly this Trello will serve as the basis of work distribution for the calculation of the Multiplier.
+
+[Link to Trello](https://trello.com/b/YSlzcNm4)
+
+
+PICTURE GOES HERE
+
+
