@@ -293,7 +293,7 @@ Why she/he wants to do it? (Why)
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Niels                                                                                                         |
 | **How** |                 By opening the app, which is functioning, when the system is not overloaded                                                 |
-| **What** |      And easy to get button that opens a form that allows to input the location, type of danger and date when happen.                                                              |
+| **What** |      And easy to get button that opens a form that allows to input the location, type of danger and the date when the incident took place.                                                              |
 | **Why**        | To contribute to the current data and get people to avoid getting robbed |
 
 | **Functional Scenario**          |                                                                                                                          |
