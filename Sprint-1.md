@@ -271,7 +271,7 @@ Why she/he wants to do it? (Why)
 | **Functional Scenario**          |      Isabella, as a user of the safety app, when it is functioning and the system is not overloaded, I want to be able to access safety information on the best tourist attraction when I'm traveling around Bogota, given that I am a tourist. To achieve this, I´d like to see an interface that shows me the most popular attractions, how safe they are, and the safeness of the zone where it is located. This will help me make informed decisions and plan for my trip accordingly.                                                                                                                      |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Isabella                                                                                                         |
-| **How** |    Wants to access safety information when the safety app is functioning, and the system is not overloaded.                                                              |
+| **How** |    By opening the safety app, when it is functioning, and the system is not overloaded, to access information.                                                              |
 | **What** |    Wants to see an interface within the app that provides information on the safety level of the best tourist attractions in Bogota, and there surrounding areas.                                                             |
 | **Why**        | To make informed decisions and plan for my trip accordingly.  |
 
@@ -282,14 +282,8 @@ Why she/he wants to do it? (Why)
 | **What** |                                                                   |
 | **Why**        |  |
 
-| **Functional Scenario**          |                                                                                                                           |
-|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Who**     |                                                                                                             |
-| **How** |                                                                  |
-| **What** |                                                                   |
-| **Why**        |  |
 
-| **Functional Scenario**  |            Nils, as a user of the app, when the app is functioning and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.                                                                                                              |
+| **Functional Scenario**  |            Nils, as a user of the app, when the app is functioning, and the system is not overloaded. I want to open the “report incident” function to notify the people that I got robbed while walking through the Jimenez Avenue.                                                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Niels                                                                                                         |
 | **How** |                 By opening the app, which is functioning, when the system is not overloaded                                                 |
