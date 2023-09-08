@@ -240,18 +240,18 @@ What she/he wants to do? (What)
 
 Why she/he wants to do it? (Why)
 
-| **Functional Scenario**          |   Lucas, as a user of your app, when the app is functioning and the system is not overload, and I'm hiking in a remote area, I want to be able to verify if my current location is safe. For this, I want to open the "Safety Map" functionality, with my location enabled, and view the safety information of the zone, so that I can feel assurance and have piece of mind during my hike.                                                                                                                     |
+| **Functional Scenario**          |   Lucas, as a user of your app, when the app is functioning and the system is not overload, and I'm hiking in a remote area, I want to be able to verify if my current location is safe. For this, I want to open the "Safety Map" functionality, with my location enabled, and view the safety information of the zone, so that I can feel assurance and have peace of mind during my hike.                                                                                                                     |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |    Lucas                                                                                                           |
 | **How** |    By opening the app, which is functioning, when the system is not overload                                                              |
-| **What** |  Verify if his current location is safe by opening the "Safety Map" functionality, enabling his location, and viewing safety information for the zone he's in.                                                                 |
-| **Why**        | To feel assurance and have piece of mind during my hike  |
+| **What** | Verify if his current location is safe by opening the "Safety Map" functionality, enabling his location, and viewing safety information for the zone he's in.                                                                 |
+| **Why**        | To feel assurance and have peace of mind during my hike |
 
 | **Functional Scenario**          |   Gwen, as a user of your apps, when the app is functioning and the system is not overload, I want to be able to get from point A to point B safely and easily. For this, I want to open the "Itinerary" functionality with my location enabled, enter point A and point B and then follow the instructions to get to my destination.                                                                                                                     |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |    Gwen, a foreign student who is terrible at understanding her surroundings                                                                                                           |
 | **How** |    By opening the app, clicking on Itinerary and entering my current location and destination, then clicking on 'zoomed-in itinerary'.                                                            |
-| **What** |  Have very cleared instructions such as a zoomed-in map with my localization represented as an arrow and the path I have to take in the next minutes indicated and the names of the street I'm in and the next one displayed and the distance between my next change of directions, ... .                                                                 |
+| **What** | Have very cleared instructions such as a zoomed-in map with my localization represented as an arrow and the path I have to take in the next minutes indicated and the names of the street I'm in and the next one displayed and the distance between my next change of directions, ... .                                                                 |
 | **Why**        | To understand the itinerary without knowing the area and the name of the streets in advance and only focusing on not getting lost since I know that I'm only taking the safest paths |
 
 | **Functional Scenario**          |   Salvador, as a user of your app, when the app is functioning and the system is not overload, I want to be able to get from point A to point B safely and easily. For this, I want to open the "Itinerary" functionality with my location enabled, enter point A and point B and then see a complete itinerary that I can memorize.                                                                                                                     |
@@ -268,12 +268,12 @@ Why she/he wants to do it? (Why)
 | **What** |  Have a constant audio guide as I walk which tells me where to turn and when I’ve arrived.                                                             	|
 | **Why**    	| So that I can walk with headphones and not worry about having correctly memorized the path  |
 
-| **Functional Scenario**          |                                                                                                                          |
+| **Functional Scenario**          |      Isabella, as a user of the safety app, when it is functioning and the system is not overloaded, I want to be able to access safety information on the best tourist attraction when I'm traveling around Bogota, given that I am a tourist. To achieve this, I´d like to see an interface that shows me the most popular attractions, how safe they are, and the safeness of the zone where it is located. This will help me make informed decisions and plan for my trip accordingly.                                                                                                                      |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Who**     |       Isabella                                                                                                         |
-| **How** |                                                                  |
-| **What** |                                                                   |
-| **Why**        |  |
+| **How** |    Wants to access safety information when the safety app is functioning, and the system is not overloaded.                                                              |
+| **What** |    Wants to see an interface within the app that provides information on the safety level of the best tourist attractions in Bogota, and there surrounding areas.                                                             |
+| **Why**        | To make informed decisions and plan for my trip accordingly.  |
 
 | **Functional Scenario**          |                                                                                                                           |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
