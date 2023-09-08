@@ -261,18 +261,12 @@ Why she/he wants to do it? (Why)
 | **What** |  Have a complete vision of my itinerary (in one screen) in a different color/light as part of a more complete map, with the names of each street and the distance I should use it for written clearly next to the corresponding segment of the map.                                                                 |
 | **Why**        | To memorize the itinerary and be able to not use my phone in the streets (I'm scared of getting robbed) and look like I know what I'm doing to blend in better. |
 
-| **Functional Scenario**      	|        Hanna, as user of your app, when the app is functioning and the system is not overload, I want to be able to get a route from Point A to Point B safely. Through the “Itinerary” functionality and the “Settings” I want to be able to use headphones to get a voice guide in German as I walk along.
-|
+| **Functional Scenario**      	|   Hanna, as user of your app, when the app is functioning and the system is not overload, I want to be able to get a route from Point A to Point B safely. Through the “Itinerary” functionality and the “Settings” I want to be able to use headphones to get a voice guide in German as I walk along.                                                                                                                 	|
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Who** 	|  	Hanna, a foreign student from Germany
-|
-| **How** |                 By opening the app, clicking Itinerary and entering my current location and destination, and then clicking walk now with the voice guide option active 
-|
-| **What** |    Have a constant audio guide as I walk which tells me where to turn and when I’ve arrived.                             	
-|
-| **Why**    	| So that I can walk with headphones and not worry about having correctly memorized the path.
-|
-
+| **Who** 	|	Hanna, a foreign student from Germany                                                                                                      	|
+| **How** |	By opening the app, clicking Itinerary and entering my current location and destination, and then clicking walk now with the voice guide option active                                                          	|
+| **What** |  Have a constant audio guide as I walk which tells me where to turn and when I’ve arrived.                                                             	|
+| **Why**    	| So that I can walk with headphones and not worry about having correctly memorized the path  |
 
 | **Functional Scenario**          |                                                                                                                          |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
