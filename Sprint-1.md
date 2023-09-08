@@ -290,12 +290,12 @@ Why she/he wants to do it? (Why)
 | **What** |      And easy to get button that opens a form that allows to input the location, type of danger and the date when the incident took place.                                                              |
 | **Why**        | To contribute to the current data and get people to avoid getting robbed |
 
-| **Functional Scenario**          |                                                                                                                          |
+| **Functional Scenario**          |                                                                                                                          | Leticia, as a user of the app, she frequently navigates the city for work. I know that some areas of the city can be unsafe, therefore, I want to open the app to identify through the heat map the zones that may be dangerous on the city so I can get to my work place as safe as possible
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Who**     |       Leticia                                                                                                         |
-| **How** |                                                                  |
-| **What** |                                                                   |
-| **Why**        |  |
+| **Who**     | Leticia |
+| **How** | By opening the app and visualisating the heat-map on the main screen|
+| **What** | A map of the city on the screen where colors going from green to red indicates the danger related to a specific zone in the city. |
+| **Why**        |  To get to her wor place as safe as possible|
 
 
 | **Functional Scenario**      	|   Juan Felipe, as user of your app, when the app is functioning and the system is not overload, I want to be able to get a route from Point A to Point B safely. Through the “Itinerary” functionality and the “Settings” I want to be able to use headphones to get a voice guide in Spanish as I walk and listen to music from another App along.                                                                                                                 	|
