@@ -115,7 +115,7 @@ According to Micheal Skok, the value proposition is "a positioning statement tha
 
 # Context Canvas
 
-![Context Canvas](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Context%20Canvas.png)
+![Context Canvas](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/Context%20Canvas.jpg)
 
 # Personas
 ## Prospective
