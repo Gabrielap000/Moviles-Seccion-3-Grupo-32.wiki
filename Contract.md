@@ -14,8 +14,16 @@ The RACI has 4 components:
 
 > Informed: The person who will revise that activity. 
 
+There should be no commits made in the GitHub after midnight on Friday. 
+
 ## Rules
-Correctly cite all information that is used. DON´T plagiarize anything. 
+Correctly cite all information that is used. 
+
+DON´T plagiarize anything (This includes not copying from ChatGPT). 
+
+Always revise everything before turning it in (This includes both content and grammar). 
+
+If somebody is not able to do their part, they have to tell the rest of the group and have a higher work load the next week.
 
 ## Consequences 
 
@@ -35,7 +43,7 @@ Does not do their part on time:
 
 * Gustavo Adolfo Tabima Luque
 
-* 
+* Gabriela Paez
 
 * 
 
