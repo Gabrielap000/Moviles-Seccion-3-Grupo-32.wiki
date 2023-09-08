@@ -305,6 +305,20 @@ Why she/he wants to do it? (Why)
 | **What** |  Have a constant audio guide as I walk which tells me where to turn and when I’ve arrived while also being able to listen to music.                                                             	|
 | **Why**    	| So that I can walk with headphones and not worry about having correctly memorized the path or getting lost while also having a good time listening to music. |
 
+| *Functional Scenario*          |  Diego, as a user of the safety app, when it is functioning and the system is not overloaded, when I come across a safety concern in my neighborhood, I want to be able to report it.                                                                                                                           |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| *Who*     |   Diego                                                                                                          |
+| *How* |     By opening the app, which is functioning, and the system is not overloaded.                                                             |
+| *What* |    Be able to put a detailed report of a crime that he witnessed.                                                              |
+| *Why*        | Contribute to the safety of the neighborhood, and let his community know when a crime has been committed.  |
+
+| *Functional Scenario*          |  Felipe, as a user of the safety app, when it is functioning and the system is not overloaded, when I am entering a high-risk area regarding safety risk, I want to receive a notification, so that I can make an informed decision on if i want to go another way.                                                                                                                      |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| *Who*     |   Felipe                                                                                                         |
+| *How* |     By opening the app, which is functioning, and the system is not overloaded.                                                             |
+| *What* |    Be able to receive notifications when I am approaching a zone which poses a safety risk.                                                                |
+| *Why*        | To be able to make an informed decision, on whether that is the path I want to take or if I want to go to that place.|
+
 # Quality Scenarios
 
 Hereunder, there are 14 quality scenarios, which "should be described from a potential race condition (Mobile app development)". Each scenario needs to have the following 5 components:
@@ -394,3 +408,16 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 | **System reaction**    	| The checkbox appears as checked, the app reloads the map with different shades adapted to this type of blindness while showing a message on the screen that says 'we are currently reloading the map based on your preferences' and then shows the map again with the new colors and a pop-up saying 'the map has been reloaded according to your preferences'.|
 
 
+| *Scenario Name*      	|   Unresponsive User Interface                                                                               	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| *Quality Attributes*    |    User Experience, Reliability                                                                                                   	|
+| *App status and context* |   The user is interacting with the apps interface                                                                                 	|
+| *Changes in the context* | The app stops responding and the interface becomes unresponsive.                                              	|
+| *System reaction*    	| The app is able to recognize this unresponsiveness of the app and displays an indicator, for example, a loading icon, so that the user is informed. |
+
+| *Scenario Name*      	|   Invalid User Credentials                                                                                    	|
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| *Quality Attributes* 	|  Security                                                                                                     	|
+| *App status and context* |  The user is attempting to sign - in to the app to log into their account.                                                                                      	|
+| *Changes in the context* |  The user enters credentials that are invalid.                                            	|
+| *System reaction*    	| It identifies that the credentials are invalid because the username and password don't match or because the username does not exist. It notifies the user that the log in wasn't successful since the password and username don't match. (It does not give out more details.)    |
