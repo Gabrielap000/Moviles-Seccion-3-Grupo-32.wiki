@@ -47,4 +47,6 @@ Does not do their part on time:
 
 * Gwenaëlle Ancel
 
+* César Luis Moreno González
+
 * 
