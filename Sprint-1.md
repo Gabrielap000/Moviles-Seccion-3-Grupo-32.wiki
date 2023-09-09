@@ -228,7 +228,7 @@ Type 5 questions are those that are "meant to answer more than one topic from th
 
 # VD Map
 
-![VD_Map](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS4/VD.png)
+![VD_Map](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/VD-Map%20Sprint%201.png)
 
 # Functional Scenarios
 
@@ -460,9 +460,5 @@ In the following video we have all reflected and talked about the personal ethic
 
 In the case of the First Sprint and its corresponding Micro-Sprints we worked mainly through whatsapp for coordinating however we've created a Trello to showcase this information clearly. The use of Trello has been approved by Mario for this Sprint, but we will be using the Github included tools in the future Sprint that include work on the repository, not just the wiki. Similarly this Trello will serve as the basis of work distribution for the calculation of the Multiplier.
 
-[Link to Trello](https://trello.com/b/YSlzcNm4)
-
-
-PICTURE GOES HERE
-
+![MS2 to Sprint 1 Work Trello.png](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/MS2%20to%20Sprint%201%20Work%20Trello.png)
 
