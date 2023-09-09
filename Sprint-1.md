@@ -452,7 +452,7 @@ Hereunder, there are 14 quality scenarios, which "should be described from a pot
 
 In the following video we have all reflected and talked about the personal ethical concerns, the professional ethical concerns, the environmental and social concerns of our product and the ethical implications of our product in the world and the people.
 
-Link to Video
+[Link to Video](https://youtu.be/zE7BaeirCOY)
 
 # Final Details
 
