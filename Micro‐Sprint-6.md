@@ -9,5 +9,7 @@ There's all the iterations we did in our UI
 ![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/41d6fa46-b0fc-4b63-aa64-e9a043a6dab2)
 ![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/5e0c4425-4ed9-4a26-8c8a-7d25e89a8b99)
 
-[Final prototype :)](https://www.figma.com/proto/OKdC4N5es6NZFrymAwhuFn/GoSafe?type=design&node-id=7-9&t=9YkaUvijUJ9B34AF-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=7%3A9&mode=design)
+## Link to Prototype
+
+[Final prototype](https://www.figma.com/proto/OKdC4N5es6NZFrymAwhuFn/GoSafe?type=design&node-id=7-9&t=9YkaUvijUJ9B34AF-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=7%3A9&mode=design)
 
