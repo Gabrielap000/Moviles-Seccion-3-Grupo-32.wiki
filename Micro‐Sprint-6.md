@@ -18,7 +18,7 @@ Currently in our Prototype we are using "DM Sans" as it looked and fit in with o
 
 ## Chosen Icons
 
-While we haven't chosen a Logo yet this one is the most recent iteration we are at, however we are still going to keep working on a new and better one for the future. Overall, we are using small and simple icons, reminiscent of the work done in The Noun Project, as we believe that flat design is more fitting and overall intone with the rest of our app.
+Even though we still have not chosen our logo, we are currently designing various sketches of the logos, so we can democratically vote on them, and have one by the end of this sprint. Below there are two logos, which we have liked. Overall, we are using small and simple icons, reminiscent of the work done in The Noun Project, as we believe that flat design is more fitting and overall intone with the rest of our app. We are currently talking to an art student called Daniela, for she is going to help us a bit with the color theory, to make it more esthetically appeasing, since she has much more experience on the subject. The idea is to interview her on Tuesday, September 19th, so she can give us an appreciation on this aspect. 
 
 ![logo2](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/SafeGo.png)
 
