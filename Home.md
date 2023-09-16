@@ -9,7 +9,7 @@ Sprint 1:
 * [Sprint 1](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/wiki/Sprint-1)
 
 Sprint 2
-* [Micro Sprint 5](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/wiki/Micro%E2%80%90Sprint-5)
+* [Micro Sprint 6](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/wiki/Micro%E2%80%90Sprint-5)
 
 Este es el grupo 32 que esta compuesto por 6 integrantes:
 
