@@ -27,8 +27,7 @@ Even though we still have not chosen our logo, we are currently designing variou
 
 ## UI Prototype and Navigational Patterns
 
-
-There's all the iterations we did in our UI
+Below are the different iterations that we have gone through with our prototype. We have tried different designs, and slight variations of the same colors, so we can choose out of many which one we like the best. Since it is a safety app, we all unanimously decided at the end, that we were going to use red, yellow and green, since it is commonly associated with danger and safety.  
 
 ![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/4099d938-270c-4548-8048-2d52eaac2285)
 ![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/41d6fa46-b0fc-4b63-aa64-e9a043a6dab2)
