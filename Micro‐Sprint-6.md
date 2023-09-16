@@ -10,7 +10,7 @@ Our app is the safest way to navigate and travel through Bogota, the capital cit
 
 ## Fonts
 
-Currently in our Prototype we are using "DM Sans" as it looked and fit in with our design choices. Using bold, and normal, to differentiate importance and titles, however we are looking into using thin, extralight, light, regular, medium, semibold, bold, extrabold, and black version of DM Sans to have a broader scope and more options within the same Font. In the following image, taken from [fontpair] (https://www.fontpair.co/fonts/dmsans) you can see the font.
+Currently in our Prototype we are using "DM Sans" as it looked and fit in with our design choices. Using bold, and normal, to differentiate importance and titles, however we are looking into using thin, extralight, light, regular, medium, semibold, bold, extrabold, and black version of DM Sans to have a broader scope and more options within the same Font. In the following image, taken from [https://www.fontpair.co/fonts/dmsans](fontpair) you can see the font.
 
 ![dm sans](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/dm%20sans.png)
 
