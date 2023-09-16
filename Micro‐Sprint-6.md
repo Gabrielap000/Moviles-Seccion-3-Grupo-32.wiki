@@ -21,7 +21,7 @@ While we haven't chosen a Logo yet this one is the most recent iteration we are 
 ![logo](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/logo.jpeg)
 
 
-## UI Prototype and Navigational Pattenrs
+## UI Prototype and Navigational Patterns
 
 
 There's all the iterations we did in our UI
