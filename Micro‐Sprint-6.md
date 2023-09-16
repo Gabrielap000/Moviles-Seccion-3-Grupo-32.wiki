@@ -1,5 +1,7 @@
 # Value Proposition
 
+Our app is the safest way to navigate and travel through Bogota, the capital city of Colombia. We do this by providing real-time safety heat maps that are made from data by both government sources and user inputs, ensuring the safest way to travel through the city. The recommended routes are meant to be able to guide you safely to your destination, giving you piece of mind. Your safety is our priority.
+
 # Prototype Design
 We had 3 basic iterations of design, as realted in the issue we started with a two color Blue Navy and blue palette, we then switched to a color identity trying to reflect our three colors of gridmap, then, we realized that that idea was convoluted and resulted in some crude design choices that we plainly didn't liked at all, we got some of the pastel colors and we decided three basic shades of green for buttons and deepness, also White as a main emphasis color and black for fonts and texts fields. 
 
