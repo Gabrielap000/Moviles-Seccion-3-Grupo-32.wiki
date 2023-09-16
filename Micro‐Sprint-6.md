@@ -1,5 +1,7 @@
 # Value Proposition
 
+Our app, SafeGo, offers a unique solution to solve the pain point of navigating through Bogota, whether you are a local or a visitor, by prioritizing both safety and efficiency. The app offers 5 key features: 
+
 Our app is the safest way to navigate and travel through Bogota, the capital city of Colombia. We do this by providing real-time safety heat maps that are made from data by both government sources and user inputs, ensuring the safest way to travel through the city. The recommended routes are meant to be able to guide you safely to your destination, giving you piece of mind. Your safety is our priority.
 
 # Prototype Design
