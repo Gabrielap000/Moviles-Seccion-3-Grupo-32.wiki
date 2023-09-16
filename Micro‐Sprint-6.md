@@ -18,6 +18,10 @@ Currently in our Prototype we are using "DM Sans" as it looked and fit in with o
 
 ## Chosen Icons
 
+While we haven't chosen a Logo yet this one is the most recent iteration we are at, however we are still going to keep working on a new and better one for the future. Overall, we are using small and simple icons, reminiscent of the work done in The Noun Project, as we believe that flat design is more fitting and overall intone with the rest of our app.
+
+![logo](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/logo.jpeg)
+
 
 ## UI Prototype and Navigational Pattenrs
 
