@@ -13,5 +13,11 @@ Our app, SafeGo, offers a unique solution to solve the pain point of navigating 
 ## Fonts
 
 ## Navigational patterns
+![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/90d9057f-6ab0-45de-adff-3456490841ae)
 
+Here's the navigation patter of the user, the usser starts in the loggin screen if he's not logged, then he can choose 4 quick travel options and his route into the map, then he has a preview of route he's going, and can start the routing process for himself.
+
+Other views available in the login screen is the registration panel, the usser registers there and can follow the user flow as intended, select a location, see the route and follow it.
+
+we have also the ! report sistem, where the user can report suspicious activity with the red exclamation button, the user can write a free handed report or deposit a premade report using the Report View.
 ## Choosen icons
